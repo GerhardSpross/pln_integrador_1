@@ -1,0 +1,1001 @@
+response_id,docente_id,region,school_type,program_phase,comment,date,self_reported_score,sentiment_label
+R10001,D1001,Valparaíso,Municipal,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (motivación).",2024-01-17,1,neutral
+R10002,D1002,Antofagasta,Rural,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (acompañamiento).",2024-08-17,5,positivo
+R10003,D1003,Los Lagos,Particular,Implementación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-04-20,3,positivo
+R10004,D1004,Metropolitana,Rural,Piloto,La capacitación inicial fue muy clara y práctica. Destaco la buena disposición de los docentes involucrados.,2024-07-12,1,positivo
+R10005,D1005,Araucanía,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada.,2024-12-04,2,neutral
+R10006,D1006,Maule,Particular,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación.,2024-11-21,3,negativo
+R10007,D1007,Valparaíso,Subvencionado,Implementación,Los resultados de lectura han mejorado notablemente. Destaco la buena disposición de los docentes involucrados.,2024-03-24,4,positivo
+R10008,D1008,Metropolitana,Subvencionado,Piloto,El uso de materiales digitales ha sido muy beneficioso. (implementación).,2024-06-10,4,positivo
+R10009,D1009,Araucanía,Rural,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (implementación).",2024-11-25,4,positivo
+R10010,D1010,Maule,Rural,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-04-22,2,positivo
+R10011,D1011,Biobío,Subvencionado,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-11-01,1,neutral
+R10012,D1012,Valparaíso,Particular,Escalamiento,Las familias están más involucradas gracias al programa. (capacitación).,2024-02-27,3,positivo
+R10013,D1013,Biobío,Municipal,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados.",2024-11-23,5,neutral
+R10014,D1014,Los Lagos,Rural,Piloto,"Algunos docentes aún se están adaptando a la metodología. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (capacitación).",2024-02-27,3,neutral
+R10015,D1015,Valparaíso,Municipal,Consolidación,Los resultados aún no reflejan los esfuerzos del equipo. (resultados).,2024-02-05,5,negativo
+R10016,D1016,Biobío,Particular,Consolidación,El tiempo destinado no alcanza para completar las actividades.,2024-04-18,5,negativo
+R10017,D1017,Ñuble,Rural,Piloto,El seguimiento fue irregular y la comunicación tardía. Destaco la buena disposición de los docentes involucrados. (logística).,2024-05-06,2,negativo
+R10018,D1018,Metropolitana,Municipal,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. (resultados).,2024-04-27,1,positivo
+R10019,D1019,Araucanía,Subvencionado,Consolidación,"Los resultados aún no reflejan los esfuerzos del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-05-04,4,negativo
+R10020,D1020,Ñuble,Municipal,Piloto,El tiempo destinado no alcanza para completar las actividades. Se valora el acompañamiento continuo del equipo técnico. (coordinación).,2024-02-01,4,negativo
+R10021,D1021,Maule,Subvencionado,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (motivación).",2024-08-24,2,neutral
+R10022,D1022,Antofagasta,Municipal,Piloto,Faltó mayor claridad en los objetivos al inicio de la implementación.,2024-11-29,5,negativo
+R10023,D1023,Biobío,Rural,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación.,2024-09-03,2,negativo
+R10024,D1024,Coquimbo,Rural,Escalamiento,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar.",2024-08-04,5,negativo
+R10025,D1025,Antofagasta,Municipal,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados. (materiales).",2024-01-30,1,neutral
+R10026,D1026,Antofagasta,Municipal,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (materiales).",2024-02-05,5,neutral
+R10027,D1027,Araucanía,Municipal,Piloto,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar.",2024-08-02,5,positivo
+R10028,D1028,Araucanía,Particular,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. (implementación).",2024-03-08,3,neutral
+R10029,D1029,Antofagasta,Particular,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-06-27,1,neutral
+R10030,D1030,Coquimbo,Municipal,Escalamiento,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico.,2024-12-05,1,negativo
+R10031,D1031,Biobío,Particular,Escalamiento,"El tiempo destinado no alcanza para completar las actividades. Además, se observó una mejora en el clima escolar.",2024-11-05,2,negativo
+R10032,D1032,Antofagasta,Rural,Escalamiento,Algunos docentes aún se están adaptando a la metodología.,2024-01-27,1,neutral
+R10033,D1033,Coquimbo,Subvencionado,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados.",2024-10-09,4,neutral
+R10034,D1034,Antofagasta,Subvencionado,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (logística).",2024-03-06,1,neutral
+R10035,D1035,Araucanía,Subvencionado,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación. (logística).,2024-06-30,5,positivo
+R10036,D1036,Araucanía,Subvencionado,Implementación,Hubo dificultades técnicas con los recursos digitales.,2024-07-30,1,negativo
+R10037,D1037,Coquimbo,Subvencionado,Piloto,Los resultados de lectura han mejorado notablemente. (resultados).,2024-07-14,1,positivo
+R10038,D1038,Araucanía,Municipal,Implementación,El tiempo destinado no alcanza para completar las actividades. Se valora el acompañamiento continuo del equipo técnico. (resultados).,2024-07-23,3,negativo
+R10039,D1039,Antofagasta,Particular,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. (seguimiento).,2024-02-29,3,positivo
+R10040,D1040,Maule,Municipal,Consolidación,Los resultados de lectura han mejorado notablemente. Se valora el acompañamiento continuo del equipo técnico. (implementación).,2024-10-22,2,positivo
+R10041,D1041,Los Lagos,Rural,Piloto,El uso de materiales digitales ha sido muy beneficioso. (acompañamiento).,2024-12-06,3,positivo
+R10042,D1042,Coquimbo,Particular,Consolidación,La comunicación con el equipo técnico ha sido adecuada.,2024-06-16,4,neutral
+R10043,D1043,Maule,Subvencionado,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Se valora el acompañamiento continuo del equipo técnico.",2024-07-26,5,neutral
+R10044,D1044,Los Lagos,Rural,Consolidación,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico.,2024-08-14,2,negativo
+R10045,D1045,Valparaíso,Subvencionado,Escalamiento,"La comunicación con el equipo técnico ha sido adecuada. Además, se observó una mejora en el clima escolar. (implementación).",2024-04-25,2,neutral
+R10046,D1046,Valparaíso,Rural,Consolidación,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico.,2024-11-18,5,positivo
+R10047,D1047,Valparaíso,Rural,Implementación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico. (capacitación).,2024-03-31,5,positivo
+R10048,D1048,Antofagasta,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar. (aprendizaje).",2024-11-09,5,neutral
+R10049,D1049,Ñuble,Particular,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (familias).",2024-11-22,3,neutral
+R10050,D1050,Valparaíso,Particular,Implementación,Los docentes no recibieron suficiente acompañamiento. (aprendizaje).,2024-05-19,3,negativo
+R10051,D1051,Araucanía,Municipal,Consolidación,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (motivación).",2024-07-27,3,positivo
+R10052,D1052,Maule,Rural,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Se valora el acompañamiento continuo del equipo técnico. (capacitación).",2024-06-29,3,neutral
+R10053,D1053,Antofagasta,Subvencionado,Consolidación,Los resultados aún no reflejan los esfuerzos del equipo.,2024-04-22,3,negativo
+R10054,D1054,Ñuble,Subvencionado,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Se valora el acompañamiento continuo del equipo técnico.",2024-07-20,5,neutral
+R10055,D1055,Biobío,Municipal,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. Se valora el acompañamiento continuo del equipo técnico. (aprendizaje).",2024-07-13,3,neutral
+R10056,D1056,Coquimbo,Municipal,Consolidación,Los resultados de lectura han mejorado notablemente. Se valora el acompañamiento continuo del equipo técnico. (coordinación).,2024-01-10,5,positivo
+R10057,D1057,Metropolitana,Municipal,Implementación,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar.",2024-04-12,1,positivo
+R10058,D1058,Ñuble,Particular,Escalamiento,"Algunos docentes aún se están adaptando a la metodología. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-03-26,5,neutral
+R10059,D1059,Biobío,Particular,Piloto,La comunicación con el equipo técnico ha sido adecuada.,2024-10-23,1,neutral
+R10060,D1060,Maule,Subvencionado,Piloto,Los docentes no recibieron suficiente acompañamiento.,2024-10-30,2,negativo
+R10061,D1061,Metropolitana,Particular,Consolidación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar.",2024-12-04,3,positivo
+R10062,D1062,Valparaíso,Rural,Escalamiento,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-11-21,4,positivo
+R10063,D1063,Antofagasta,Rural,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados.",2024-08-11,5,neutral
+R10064,D1064,Araucanía,Rural,Consolidación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar. (aprendizaje).",2024-06-21,1,positivo
+R10065,D1065,Los Lagos,Particular,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (docentes).",2024-10-11,1,neutral
+R10066,D1066,Ñuble,Rural,Consolidación,Algunos docentes aún se están adaptando a la metodología. Se valora el acompañamiento continuo del equipo técnico. (resultados).,2024-01-09,1,neutral
+R10067,D1067,Ñuble,Particular,Consolidación,La capacitación inicial fue muy clara y práctica. (logística).,2024-10-08,3,positivo
+R10068,D1068,Los Lagos,Municipal,Implementación,La capacitación inicial fue muy clara y práctica. Destaco la buena disposición de los docentes involucrados. (acompañamiento).,2024-04-08,2,positivo
+R10069,D1069,Antofagasta,Particular,Piloto,"Los recursos son suficientes, pero podrían actualizarse.",2024-04-09,3,neutral
+R10070,D1070,Antofagasta,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (materiales).",2024-11-22,4,positivo
+R10071,D1071,Los Lagos,Subvencionado,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. (aprendizaje).,2024-05-09,4,positivo
+R10072,D1072,Biobío,Subvencionado,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. (materiales).,2024-02-13,2,positivo
+R10073,D1073,Antofagasta,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (resultados).,2024-08-14,3,positivo
+R10074,D1074,Valparaíso,Subvencionado,Implementación,"Hubo dificultades técnicas con los recursos digitales. Además, se observó una mejora en el clima escolar.",2024-05-15,1,negativo
+R10075,D1075,Ñuble,Rural,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (coordinación).",2024-01-17,2,positivo
+R10076,D1076,Coquimbo,Subvencionado,Consolidación,Los resultados de lectura han mejorado notablemente. (resultados).,2024-02-28,5,positivo
+R10077,D1077,Valparaíso,Municipal,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-06-06,5,positivo
+R10078,D1078,Coquimbo,Rural,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (aprendizaje).",2024-09-13,5,neutral
+R10079,D1079,Los Lagos,Particular,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-02-16,2,neutral
+R10080,D1080,Coquimbo,Municipal,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. (capacitación).,2024-08-28,5,negativo
+R10081,D1081,Ñuble,Municipal,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. Se valora el acompañamiento continuo del equipo técnico.",2024-06-27,4,neutral
+R10082,D1082,Coquimbo,Rural,Piloto,"El uso de materiales digitales ha sido muy beneficioso. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-08-20,1,positivo
+R10083,D1083,Metropolitana,Rural,Consolidación,Los resultados de lectura han mejorado notablemente. Se valora el acompañamiento continuo del equipo técnico.,2024-01-28,2,positivo
+R10084,D1084,Metropolitana,Subvencionado,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-10-08,2,neutral
+R10085,D1085,Araucanía,Subvencionado,Escalamiento,Hubo dificultades técnicas con los recursos digitales. (capacitación).,2024-10-09,1,negativo
+R10086,D1086,Biobío,Rural,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. Además, se observó una mejora en el clima escolar. (evaluación).",2024-09-17,3,neutral
+R10087,D1087,Maule,Subvencionado,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (motivación).",2024-02-05,3,neutral
+R10088,D1088,Antofagasta,Particular,Piloto,Los resultados aún no reflejan los esfuerzos del equipo.,2024-05-24,3,negativo
+R10089,D1089,Ñuble,Rural,Escalamiento,Los docentes no recibieron suficiente acompañamiento. (motivación).,2024-06-19,5,negativo
+R10090,D1090,Araucanía,Rural,Implementación,Hubo dificultades técnicas con los recursos digitales. (acompañamiento).,2024-07-29,1,negativo
+R10091,D1091,Maule,Subvencionado,Consolidación,La capacitación inicial fue muy clara y práctica.,2024-01-19,2,positivo
+R10092,D1092,Ñuble,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-01-08,2,neutral
+R10093,D1093,Los Lagos,Rural,Piloto,La comunicación con el equipo técnico ha sido adecuada. (docentes).,2024-06-17,5,neutral
+R10094,D1094,Ñuble,Municipal,Piloto,Los resultados de lectura han mejorado notablemente.,2024-04-30,3,positivo
+R10095,D1095,Valparaíso,Rural,Implementación,"El seguimiento fue irregular y la comunicación tardía. Además, se observó una mejora en el clima escolar.",2024-12-21,3,negativo
+R10096,D1096,Maule,Subvencionado,Implementación,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar. (logística).",2024-09-28,4,negativo
+R10097,D1097,Maule,Subvencionado,Consolidación,"Algunos docentes aún se están adaptando a la metodología. Además, se observó una mejora en el clima escolar.",2024-10-25,2,neutral
+R10098,D1098,Ñuble,Particular,Implementación,El uso de materiales digitales ha sido muy beneficioso. Destaco la buena disposición de los docentes involucrados.,2024-02-07,4,positivo
+R10099,D1099,Ñuble,Particular,Implementación,Los docentes no recibieron suficiente acompañamiento. Se valora el acompañamiento continuo del equipo técnico.,2024-07-15,4,negativo
+R10100,D1100,Metropolitana,Rural,Escalamiento,La capacitación inicial fue muy clara y práctica. (estudiantes).,2024-01-05,5,positivo
+R10101,D1101,Coquimbo,Subvencionado,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (familias).,2024-04-22,2,negativo
+R10102,D1102,Biobío,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada.,2024-06-07,4,neutral
+R10103,D1103,Los Lagos,Rural,Implementación,Los resultados de lectura han mejorado notablemente. (estudiantes).,2024-04-12,2,positivo
+R10104,D1104,Biobío,Particular,Consolidación,Escasez de materiales impresos en algunas escuelas.,2024-05-31,3,negativo
+R10105,D1105,Maule,Particular,Piloto,Hubo dificultades técnicas con los recursos digitales. (resultados).,2024-07-21,1,negativo
+R10106,D1106,Coquimbo,Rural,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-02-25,2,positivo
+R10107,D1107,Valparaíso,Rural,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (resultados).",2024-11-28,4,neutral
+R10108,D1108,Valparaíso,Municipal,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (familias).,2024-10-02,2,positivo
+R10109,D1109,Antofagasta,Rural,Implementación,Los resultados de lectura han mejorado notablemente.,2024-07-31,1,positivo
+R10110,D1110,Metropolitana,Particular,Implementación,Los docentes no recibieron suficiente acompañamiento.,2024-08-15,4,negativo
+R10111,D1111,Metropolitana,Rural,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. Destaco la buena disposición de los docentes involucrados. (logística).,2024-04-07,1,negativo
+R10112,D1112,Metropolitana,Municipal,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo.,2024-05-04,2,negativo
+R10113,D1113,Los Lagos,Subvencionado,Piloto,"El tiempo destinado no alcanza para completar las actividades. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (resultados).",2024-05-21,2,negativo
+R10114,D1114,Biobío,Municipal,Escalamiento,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (capacitación).",2024-05-01,5,negativo
+R10115,D1115,Antofagasta,Municipal,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-08-31,4,positivo
+R10116,D1116,Metropolitana,Particular,Consolidación,Los docentes no recibieron suficiente acompañamiento. (resultados).,2024-11-25,1,negativo
+R10117,D1117,Ñuble,Rural,Piloto,La capacitación inicial fue muy clara y práctica. (evaluación).,2024-02-11,3,positivo
+R10118,D1118,Ñuble,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Destaco la buena disposición de los docentes involucrados. (estudiantes).",2024-12-25,1,neutral
+R10119,D1119,Maule,Rural,Implementación,El seguimiento fue irregular y la comunicación tardía. (acompañamiento).,2024-07-30,3,negativo
+R10120,D1120,Los Lagos,Particular,Escalamiento,Hubo dificultades técnicas con los recursos digitales. (coordinación).,2024-03-19,4,negativo
+R10121,D1121,Biobío,Municipal,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación. Se valora el acompañamiento continuo del equipo técnico. (logística).,2024-12-09,1,positivo
+R10122,D1122,Coquimbo,Particular,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (materiales).,2024-02-23,5,neutral
+R10123,D1123,Los Lagos,Particular,Piloto,Algunos docentes aún se están adaptando a la metodología. (evaluación).,2024-05-22,5,neutral
+R10124,D1124,Antofagasta,Municipal,Escalamiento,La capacitación inicial fue muy clara y práctica.,2024-01-15,2,positivo
+R10125,D1125,Biobío,Rural,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación. Destaco la buena disposición de los docentes involucrados. (recursos).,2024-03-13,1,positivo
+R10126,D1126,Los Lagos,Particular,Escalamiento,Las familias están más involucradas gracias al programa. Se valora el acompañamiento continuo del equipo técnico. (recursos).,2024-10-17,5,positivo
+R10127,D1127,Coquimbo,Rural,Consolidación,"Los estudiantes muestran un gran interés en las actividades propuestas. Además, se observó una mejora en el clima escolar.",2024-09-05,5,positivo
+R10128,D1128,Coquimbo,Rural,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Además, se observó una mejora en el clima escolar. (evaluación).",2024-01-24,2,neutral
+R10129,D1129,Biobío,Particular,Escalamiento,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (acompañamiento).",2024-06-16,1,positivo
+R10130,D1130,Antofagasta,Particular,Piloto,El uso de materiales digitales ha sido muy beneficioso. (resultados).,2024-07-22,1,positivo
+R10131,D1131,Maule,Rural,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-05-28,1,neutral
+R10132,D1132,Los Lagos,Municipal,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. Se valora el acompañamiento continuo del equipo técnico.",2024-02-24,2,neutral
+R10133,D1133,Los Lagos,Subvencionado,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (estudiantes).",2024-03-27,1,neutral
+R10134,D1134,Los Lagos,Subvencionado,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (logística).",2024-02-22,2,neutral
+R10135,D1135,Valparaíso,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-08-25,5,positivo
+R10136,D1136,Los Lagos,Particular,Implementación,Hubo dificultades técnicas con los recursos digitales.,2024-08-13,1,negativo
+R10137,D1137,Antofagasta,Municipal,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. Destaco la buena disposición de los docentes involucrados. (logística).,2024-08-24,4,neutral
+R10138,D1138,Antofagasta,Rural,Consolidación,Los resultados de lectura han mejorado notablemente. (tiempo).,2024-10-24,5,positivo
+R10139,D1139,Los Lagos,Rural,Implementación,El seguimiento fue irregular y la comunicación tardía. (acompañamiento).,2024-02-01,4,negativo
+R10140,D1140,Metropolitana,Subvencionado,Consolidación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar. (recursos).",2024-08-12,5,positivo
+R10141,D1141,Metropolitana,Particular,Piloto,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados. (implementación).,2024-06-17,1,neutral
+R10142,D1142,Los Lagos,Particular,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (motivación).",2024-03-07,5,neutral
+R10143,D1143,Los Lagos,Subvencionado,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Se valora el acompañamiento continuo del equipo técnico.",2024-11-26,4,neutral
+R10144,D1144,Los Lagos,Rural,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-04-25,2,neutral
+R10145,D1145,Los Lagos,Subvencionado,Consolidación,Los resultados de lectura han mejorado notablemente. (materiales).,2024-03-19,2,positivo
+R10146,D1146,Biobío,Rural,Piloto,El uso de materiales digitales ha sido muy beneficioso.,2024-07-29,3,positivo
+R10147,D1147,Ñuble,Subvencionado,Implementación,Algunos docentes aún se están adaptando a la metodología.,2024-06-07,4,neutral
+R10148,D1148,Maule,Rural,Implementación,El tiempo destinado no alcanza para completar las actividades. Se valora el acompañamiento continuo del equipo técnico. (estudiantes).,2024-04-12,5,negativo
+R10149,D1149,Antofagasta,Municipal,Piloto,Los resultados de lectura han mejorado notablemente. Se valora el acompañamiento continuo del equipo técnico.,2024-05-25,1,positivo
+R10150,D1150,Valparaíso,Subvencionado,Consolidación,Escasez de materiales impresos en algunas escuelas. (coordinación).,2024-06-27,1,negativo
+R10151,D1151,Los Lagos,Subvencionado,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (tiempo).",2024-06-12,1,neutral
+R10152,D1152,Ñuble,Subvencionado,Consolidación,"El seguimiento fue irregular y la comunicación tardía. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (estudiantes).",2024-08-17,5,negativo
+R10153,D1153,Antofagasta,Rural,Piloto,"Los estudiantes muestran un gran interés en las actividades propuestas. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-05-27,2,positivo
+R10154,D1154,Antofagasta,Municipal,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico. (familias).,2024-03-14,3,positivo
+R10155,D1155,Antofagasta,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Se valora el acompañamiento continuo del equipo técnico. (tiempo).",2024-09-26,5,neutral
+R10156,D1156,Metropolitana,Rural,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (familias).",2024-05-09,1,neutral
+R10157,D1157,Los Lagos,Subvencionado,Piloto,"Los estudiantes muestran un gran interés en las actividades propuestas. Además, se observó una mejora en el clima escolar.",2024-06-29,5,positivo
+R10158,D1158,Ñuble,Subvencionado,Implementación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-02-02,4,positivo
+R10159,D1159,Los Lagos,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-10-05,4,positivo
+R10160,D1160,Los Lagos,Particular,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación. (materiales).,2024-07-07,4,positivo
+R10161,D1161,Los Lagos,Subvencionado,Consolidación,El seguimiento fue irregular y la comunicación tardía.,2024-12-20,4,negativo
+R10162,D1162,Maule,Municipal,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-11-04,2,positivo
+R10163,D1163,Coquimbo,Rural,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados.",2024-03-26,4,neutral
+R10164,D1164,Maule,Particular,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-02-08,4,positivo
+R10165,D1165,Biobío,Rural,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación. (capacitación).,2024-03-05,1,positivo
+R10166,D1166,Metropolitana,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-07-08,3,positivo
+R10167,D1167,Los Lagos,Particular,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (seguimiento).",2024-02-28,1,neutral
+R10168,D1168,Valparaíso,Particular,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-12-26,4,neutral
+R10169,D1169,Valparaíso,Rural,Implementación,Las familias están más involucradas gracias al programa. Se valora el acompañamiento continuo del equipo técnico. (motivación).,2024-08-15,1,positivo
+R10170,D1170,Valparaíso,Particular,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo.,2024-03-21,2,negativo
+R10171,D1171,Araucanía,Rural,Piloto,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-07-03,5,negativo
+R10172,D1172,Valparaíso,Particular,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (tiempo).",2024-09-02,5,neutral
+R10173,D1173,Valparaíso,Rural,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (implementación).",2024-12-14,5,neutral
+R10174,D1174,Biobío,Subvencionado,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-09-14,1,positivo
+R10175,D1175,Los Lagos,Particular,Piloto,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (resultados).",2024-05-08,2,negativo
+R10176,D1176,Valparaíso,Subvencionado,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Destaco la buena disposición de los docentes involucrados.",2024-03-28,5,neutral
+R10177,D1177,Metropolitana,Municipal,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-11-24,5,neutral
+R10178,D1178,Ñuble,Particular,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (capacitación).",2024-09-04,2,positivo
+R10179,D1179,Biobío,Rural,Consolidación,El seguimiento fue irregular y la comunicación tardía. (materiales).,2024-09-04,4,negativo
+R10180,D1180,Los Lagos,Rural,Implementación,Las familias están más involucradas gracias al programa. Destaco la buena disposición de los docentes involucrados.,2024-07-08,5,positivo
+R10181,D1181,Biobío,Municipal,Piloto,"Los recursos son suficientes, pero podrían actualizarse. Además, se observó una mejora en el clima escolar. (resultados).",2024-05-28,4,neutral
+R10182,D1182,Los Lagos,Subvencionado,Implementación,"Hubo dificultades técnicas con los recursos digitales. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-12,5,negativo
+R10183,D1183,Antofagasta,Rural,Implementación,"Los recursos son suficientes, pero podrían actualizarse. (seguimiento).",2024-04-20,5,neutral
+R10184,D1184,Valparaíso,Rural,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico. (capacitación).,2024-05-15,3,positivo
+R10185,D1185,Los Lagos,Particular,Piloto,"Escasez de materiales impresos en algunas escuelas. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-07-16,5,negativo
+R10186,D1186,Maule,Particular,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar. (evaluación).",2024-10-12,3,neutral
+R10187,D1187,Metropolitana,Municipal,Implementación,El tiempo destinado no alcanza para completar las actividades. (materiales).,2024-06-19,4,negativo
+R10188,D1188,Los Lagos,Subvencionado,Consolidación,Algunos docentes aún se están adaptando a la metodología. (implementación).,2024-11-11,3,neutral
+R10189,D1189,Ñuble,Municipal,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (estudiantes).",2024-06-18,1,neutral
+R10190,D1190,Araucanía,Municipal,Consolidación,"Los docentes no recibieron suficiente acompañamiento. Además, se observó una mejora en el clima escolar. (docentes).",2024-03-28,5,negativo
+R10191,D1191,Metropolitana,Municipal,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (resultados).",2024-01-10,4,neutral
+R10192,D1192,Metropolitana,Subvencionado,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (familias).",2024-10-14,3,positivo
+R10193,D1193,Ñuble,Particular,Escalamiento,Hubo dificultades técnicas con los recursos digitales. (recursos).,2024-12-12,3,negativo
+R10194,D1194,Araucanía,Particular,Escalamiento,Algunos docentes aún se están adaptando a la metodología. (estudiantes).,2024-12-26,2,neutral
+R10195,D1195,Coquimbo,Municipal,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados. (docentes).",2024-07-21,3,neutral
+R10196,D1196,Los Lagos,Rural,Escalamiento,"Los resultados aún no reflejan los esfuerzos del equipo. Además, se observó una mejora en el clima escolar. (tiempo).",2024-09-02,2,negativo
+R10197,D1197,Araucanía,Municipal,Implementación,Las familias están más involucradas gracias al programa. Destaco la buena disposición de los docentes involucrados. (resultados).,2024-11-22,2,positivo
+R10198,D1198,Metropolitana,Subvencionado,Consolidación,La capacitación inicial fue muy clara y práctica. Se valora el acompañamiento continuo del equipo técnico. (motivación).,2024-11-30,4,positivo
+R10199,D1199,Metropolitana,Municipal,Implementación,Algunos docentes aún se están adaptando a la metodología. (estudiantes).,2024-09-30,1,neutral
+R10200,D1200,Metropolitana,Rural,Consolidación,El tiempo destinado no alcanza para completar las actividades.,2024-04-05,3,negativo
+R10201,D1001,Los Lagos,Particular,Consolidación,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar.",2024-11-24,5,negativo
+R10202,D1002,Valparaíso,Particular,Implementación,Algunos docentes aún se están adaptando a la metodología. (acompañamiento).,2024-08-22,3,neutral
+R10203,D1003,Araucanía,Subvencionado,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-08-06,5,neutral
+R10204,D1004,Ñuble,Particular,Implementación,La capacitación inicial fue muy clara y práctica. (motivación).,2024-01-04,3,positivo
+R10205,D1005,Coquimbo,Municipal,Escalamiento,La capacitación inicial fue muy clara y práctica.,2024-11-30,3,positivo
+R10206,D1006,Maule,Particular,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. (recursos).",2024-11-23,3,neutral
+R10207,D1007,Los Lagos,Rural,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (aprendizaje).",2024-10-02,2,positivo
+R10208,D1008,Valparaíso,Rural,Escalamiento,El seguimiento fue irregular y la comunicación tardía.,2024-02-09,5,negativo
+R10209,D1009,Biobío,Particular,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (motivación).,2024-02-29,2,positivo
+R10210,D1010,Ñuble,Subvencionado,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Se valora el acompañamiento continuo del equipo técnico.",2024-08-21,5,neutral
+R10211,D1011,Maule,Particular,Piloto,La capacitación inicial fue muy clara y práctica. (capacitación).,2024-04-21,5,positivo
+R10212,D1012,Valparaíso,Rural,Piloto,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar. (materiales).",2024-05-26,4,positivo
+R10213,D1013,Maule,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-08-17,4,positivo
+R10214,D1014,Biobío,Particular,Piloto,El uso de materiales digitales ha sido muy beneficioso.,2024-04-01,5,positivo
+R10215,D1015,Metropolitana,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (capacitación).",2024-12-10,5,positivo
+R10216,D1016,Biobío,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (logística).",2024-02-27,1,neutral
+R10217,D1017,Metropolitana,Subvencionado,Implementación,Hubo dificultades técnicas con los recursos digitales.,2024-02-04,1,negativo
+R10218,D1018,Metropolitana,Subvencionado,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-07-24,4,neutral
+R10219,D1019,Biobío,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-10-21,3,positivo
+R10220,D1020,Antofagasta,Subvencionado,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (motivación).,2024-06-02,3,neutral
+R10221,D1021,Maule,Rural,Piloto,Las familias están más involucradas gracias al programa.,2024-06-25,4,positivo
+R10222,D1022,Maule,Subvencionado,Consolidación,Escasez de materiales impresos en algunas escuelas. (estudiantes).,2024-05-03,2,negativo
+R10223,D1023,Antofagasta,Rural,Consolidación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-10-12,5,positivo
+R10224,D1024,Ñuble,Particular,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-10-01,2,positivo
+R10225,D1025,Valparaíso,Subvencionado,Implementación,La capacitación inicial fue muy clara y práctica.,2024-09-02,2,positivo
+R10226,D1026,Valparaíso,Rural,Implementación,"Escasez de materiales impresos en algunas escuelas. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-12-22,5,negativo
+R10227,D1027,Maule,Rural,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (estudiantes).",2024-06-06,3,neutral
+R10228,D1028,Ñuble,Particular,Implementación,La capacitación inicial fue muy clara y práctica.,2024-07-08,3,positivo
+R10229,D1029,Metropolitana,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-05-31,2,neutral
+R10230,D1030,Coquimbo,Rural,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (implementación).",2024-08-23,2,positivo
+R10231,D1031,Antofagasta,Municipal,Piloto,"Los recursos son suficientes, pero podrían actualizarse. Se valora el acompañamiento continuo del equipo técnico. (materiales).",2024-12-08,1,neutral
+R10232,D1032,Metropolitana,Subvencionado,Consolidación,"Hubo dificultades técnicas con los recursos digitales. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (motivación).",2024-07-10,1,negativo
+R10233,D1033,Ñuble,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada.,2024-09-29,5,neutral
+R10234,D1034,Metropolitana,Rural,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (estudiantes).",2024-02-24,1,neutral
+R10235,D1035,Coquimbo,Rural,Piloto,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados.,2024-07-10,4,neutral
+R10236,D1036,Metropolitana,Municipal,Consolidación,Algunos docentes aún se están adaptando a la metodología. (tiempo).,2024-07-13,4,neutral
+R10237,D1037,Valparaíso,Rural,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-11-26,3,neutral
+R10238,D1038,Araucanía,Subvencionado,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-05-18,1,neutral
+R10239,D1039,Metropolitana,Subvencionado,Escalamiento,El seguimiento fue irregular y la comunicación tardía.,2024-01-09,2,negativo
+R10240,D1040,Coquimbo,Subvencionado,Implementación,La comunicación con el equipo técnico ha sido adecuada.,2024-10-17,4,neutral
+R10241,D1041,Valparaíso,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-02-20,4,neutral
+R10242,D1042,Los Lagos,Municipal,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico.,2024-08-18,4,positivo
+R10243,D1043,Valparaíso,Particular,Implementación,Las familias están más involucradas gracias al programa. (seguimiento).,2024-02-07,1,positivo
+R10244,D1044,Maule,Particular,Escalamiento,La capacitación inicial fue muy clara y práctica.,2024-02-24,1,positivo
+R10245,D1045,Valparaíso,Subvencionado,Piloto,Los resultados de lectura han mejorado notablemente.,2024-04-05,4,positivo
+R10246,D1046,Los Lagos,Municipal,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (tiempo).",2024-07-16,1,neutral
+R10247,D1047,Antofagasta,Subvencionado,Implementación,La capacitación inicial fue muy clara y práctica.,2024-12-16,4,positivo
+R10248,D1048,Maule,Particular,Consolidación,Los resultados de lectura han mejorado notablemente. Se valora el acompañamiento continuo del equipo técnico. (recursos).,2024-06-02,4,positivo
+R10249,D1049,Ñuble,Subvencionado,Consolidación,"Escasez de materiales impresos en algunas escuelas. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-02-24,2,negativo
+R10250,D1050,Los Lagos,Rural,Escalamiento,La capacitación inicial fue muy clara y práctica. Se valora el acompañamiento continuo del equipo técnico.,2024-08-08,5,positivo
+R10251,D1051,Ñuble,Particular,Implementación,Los resultados de lectura han mejorado notablemente.,2024-07-22,3,positivo
+R10252,D1052,Araucanía,Particular,Consolidación,El uso de materiales digitales ha sido muy beneficioso.,2024-05-23,4,positivo
+R10253,D1053,Antofagasta,Municipal,Consolidación,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-12-28,2,positivo
+R10254,D1054,Ñuble,Subvencionado,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. (coordinación).",2024-05-03,3,neutral
+R10255,D1055,Ñuble,Rural,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (aprendizaje).,2024-10-05,1,neutral
+R10256,D1056,Valparaíso,Municipal,Implementación,Escasez de materiales impresos en algunas escuelas.,2024-12-02,3,negativo
+R10257,D1057,Los Lagos,Rural,Piloto,Las familias están más involucradas gracias al programa. Se valora el acompañamiento continuo del equipo técnico.,2024-01-06,1,positivo
+R10258,D1058,Ñuble,Particular,Consolidación,Las familias están más involucradas gracias al programa. (resultados).,2024-08-25,5,positivo
+R10259,D1059,Maule,Municipal,Piloto,"Algunos docentes aún se están adaptando a la metodología. Además, se observó una mejora en el clima escolar. (estudiantes).",2024-03-13,3,neutral
+R10260,D1060,Ñuble,Municipal,Consolidación,La capacitación inicial fue muy clara y práctica. (logística).,2024-12-22,4,positivo
+R10261,D1061,Valparaíso,Subvencionado,Implementación,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar. (implementación).",2024-09-21,2,positivo
+R10262,D1062,Araucanía,Rural,Implementación,"Los recursos son suficientes, pero podrían actualizarse.",2024-04-05,4,neutral
+R10263,D1063,Maule,Municipal,Implementación,El uso de materiales digitales ha sido muy beneficioso. (coordinación).,2024-04-15,3,positivo
+R10264,D1064,Los Lagos,Particular,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. (recursos).,2024-08-22,1,negativo
+R10265,D1065,Los Lagos,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-10-27,1,positivo
+R10266,D1066,Valparaíso,Subvencionado,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación. (estudiantes).,2024-03-01,2,positivo
+R10267,D1067,Biobío,Rural,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (coordinación).",2024-04-05,4,positivo
+R10268,D1068,Biobío,Subvencionado,Consolidación,La comunicación con el equipo técnico ha sido adecuada.,2024-05-27,2,neutral
+R10269,D1069,Metropolitana,Rural,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (logística).,2024-04-09,4,positivo
+R10270,D1070,Maule,Rural,Consolidación,Los docentes no recibieron suficiente acompañamiento. (familias).,2024-03-26,1,negativo
+R10271,D1071,Biobío,Rural,Consolidación,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados. (estudiantes).,2024-10-08,5,neutral
+R10272,D1072,Ñuble,Subvencionado,Consolidación,Los estudiantes muestran un gran interés en las actividades propuestas. Destaco la buena disposición de los docentes involucrados. (materiales).,2024-02-22,2,positivo
+R10273,D1073,Ñuble,Municipal,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (tiempo).,2024-04-17,5,positivo
+R10274,D1074,Araucanía,Subvencionado,Piloto,La comunicación con el equipo técnico ha sido adecuada. (motivación).,2024-10-18,3,neutral
+R10275,D1075,Coquimbo,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (estudiantes).",2024-03-10,4,neutral
+R10276,D1076,Araucanía,Subvencionado,Escalamiento,Escasez de materiales impresos en algunas escuelas. (motivación).,2024-05-06,4,negativo
+R10277,D1077,Maule,Rural,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-11-20,1,neutral
+R10278,D1078,Los Lagos,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada. Destaco la buena disposición de los docentes involucrados. (familias).,2024-08-22,3,neutral
+R10279,D1079,Araucanía,Rural,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (coordinación).,2024-06-14,3,negativo
+R10280,D1080,Metropolitana,Municipal,Piloto,Las familias están más involucradas gracias al programa. Se valora el acompañamiento continuo del equipo técnico.,2024-11-16,4,positivo
+R10281,D1081,Araucanía,Subvencionado,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación. Se valora el acompañamiento continuo del equipo técnico. (coordinación).,2024-03-22,3,positivo
+R10282,D1082,Biobío,Municipal,Consolidación,Los resultados de lectura han mejorado notablemente. Destaco la buena disposición de los docentes involucrados.,2024-11-16,3,positivo
+R10283,D1083,Metropolitana,Subvencionado,Consolidación,Algunos docentes aún se están adaptando a la metodología. (evaluación).,2024-02-09,2,neutral
+R10284,D1084,Valparaíso,Rural,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (implementación).",2024-09-01,1,neutral
+R10285,D1085,Los Lagos,Particular,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (implementación).,2024-07-14,2,positivo
+R10286,D1086,Biobío,Rural,Escalamiento,"La comunicación con el equipo técnico ha sido adecuada. Además, se observó una mejora en el clima escolar.",2024-04-19,2,neutral
+R10287,D1087,Valparaíso,Municipal,Implementación,Los docentes no recibieron suficiente acompañamiento.,2024-03-04,5,negativo
+R10288,D1088,Araucanía,Particular,Piloto,"Los recursos son suficientes, pero podrían actualizarse. (motivación).",2024-05-07,5,neutral
+R10289,D1089,Metropolitana,Particular,Implementación,La comunicación con el equipo técnico ha sido adecuada.,2024-09-22,5,neutral
+R10290,D1090,Araucanía,Rural,Consolidación,"La comunicación con el equipo técnico ha sido adecuada. Además, se observó una mejora en el clima escolar.",2024-02-27,2,neutral
+R10291,D1091,Los Lagos,Subvencionado,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-10-18,4,neutral
+R10292,D1092,Valparaíso,Municipal,Piloto,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-01-08,3,positivo
+R10293,D1093,Antofagasta,Rural,Consolidación,Los estudiantes muestran un gran interés en las actividades propuestas. (estudiantes).,2024-12-25,4,positivo
+R10294,D1094,Coquimbo,Municipal,Implementación,Las familias están más involucradas gracias al programa. (tiempo).,2024-03-20,5,positivo
+R10295,D1095,Valparaíso,Particular,Consolidación,Las familias están más involucradas gracias al programa.,2024-05-02,1,positivo
+R10296,D1096,Valparaíso,Municipal,Implementación,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar. (recursos).",2024-12-25,1,positivo
+R10297,D1097,Coquimbo,Subvencionado,Escalamiento,Los resultados de lectura han mejorado notablemente.,2024-03-05,3,positivo
+R10298,D1098,Coquimbo,Municipal,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (coordinación).",2024-12-30,5,neutral
+R10299,D1099,Biobío,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (familias).",2024-05-10,1,neutral
+R10300,D1100,Metropolitana,Municipal,Implementación,El seguimiento fue irregular y la comunicación tardía. (capacitación).,2024-01-24,4,negativo
+R10301,D1101,Araucanía,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (coordinación).",2024-08-01,3,positivo
+R10302,D1102,Biobío,Subvencionado,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. (materiales).,2024-07-24,1,positivo
+R10303,D1103,Metropolitana,Particular,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. Destaco la buena disposición de los docentes involucrados. (aprendizaje).,2024-05-29,5,negativo
+R10304,D1104,Araucanía,Subvencionado,Implementación,El seguimiento fue irregular y la comunicación tardía. (familias).,2024-01-04,4,negativo
+R10305,D1105,Metropolitana,Rural,Escalamiento,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar.",2024-02-23,2,positivo
+R10306,D1106,Biobío,Particular,Piloto,Algunos docentes aún se están adaptando a la metodología.,2024-01-23,2,neutral
+R10307,D1107,Ñuble,Municipal,Piloto,Los docentes no recibieron suficiente acompañamiento.,2024-09-15,2,negativo
+R10308,D1108,Araucanía,Particular,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Además, se observó una mejora en el clima escolar. (motivación).",2024-06-10,4,neutral
+R10309,D1109,Araucanía,Subvencionado,Piloto,La comunicación con el equipo técnico ha sido adecuada. Se valora el acompañamiento continuo del equipo técnico. (tiempo).,2024-03-20,1,neutral
+R10310,D1110,Ñuble,Particular,Consolidación,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-05-15,1,positivo
+R10311,D1111,Metropolitana,Subvencionado,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-03-16,1,positivo
+R10312,D1112,Coquimbo,Subvencionado,Piloto,"Los recursos son suficientes, pero podrían actualizarse. Además, se observó una mejora en el clima escolar.",2024-07-26,4,neutral
+R10313,D1113,Valparaíso,Municipal,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Se valora el acompañamiento continuo del equipo técnico. (motivación).",2024-04-23,2,neutral
+R10314,D1114,Valparaíso,Municipal,Piloto,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar. (docentes).",2024-04-11,4,positivo
+R10315,D1115,Los Lagos,Municipal,Piloto,Faltó mayor claridad en los objetivos al inicio de la implementación.,2024-08-24,1,negativo
+R10316,D1116,Ñuble,Municipal,Consolidación,Las familias están más involucradas gracias al programa.,2024-12-15,4,positivo
+R10317,D1117,Biobío,Municipal,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (aprendizaje).",2024-11-27,3,positivo
+R10318,D1118,Biobío,Rural,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (seguimiento).",2024-11-25,5,neutral
+R10319,D1119,Los Lagos,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (seguimiento).,2024-06-25,5,positivo
+R10320,D1120,Metropolitana,Particular,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Además, se observó una mejora en el clima escolar. (resultados).",2024-08-29,5,neutral
+R10321,D1121,Valparaíso,Subvencionado,Implementación,Las familias están más involucradas gracias al programa.,2024-05-16,5,positivo
+R10322,D1122,Los Lagos,Subvencionado,Implementación,"El seguimiento fue irregular y la comunicación tardía. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (seguimiento).",2024-05-01,5,negativo
+R10323,D1123,Metropolitana,Particular,Implementación,El uso de materiales digitales ha sido muy beneficioso.,2024-10-15,2,positivo
+R10324,D1124,Biobío,Rural,Piloto,Los resultados aún no reflejan los esfuerzos del equipo. (estudiantes).,2024-02-16,1,negativo
+R10325,D1125,Biobío,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Se valora el acompañamiento continuo del equipo técnico. (acompañamiento).",2024-06-14,1,positivo
+R10326,D1126,Antofagasta,Particular,Piloto,Las familias están más involucradas gracias al programa. (evaluación).,2024-07-10,4,positivo
+R10327,D1127,Maule,Rural,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-03-30,5,neutral
+R10328,D1128,Maule,Particular,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (recursos).",2024-03-06,2,neutral
+R10329,D1129,Biobío,Particular,Implementación,La comunicación con el equipo técnico ha sido adecuada. (materiales).,2024-11-23,5,neutral
+R10330,D1130,Biobío,Municipal,Escalamiento,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar. (implementación).",2024-08-16,1,positivo
+R10331,D1131,Metropolitana,Municipal,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (evaluación).",2024-08-12,4,positivo
+R10332,D1132,Valparaíso,Rural,Implementación,Hubo dificultades técnicas con los recursos digitales. (seguimiento).,2024-03-24,4,negativo
+R10333,D1133,Valparaíso,Particular,Implementación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar. (evaluación).",2024-07-11,2,positivo
+R10334,D1134,Los Lagos,Rural,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-08-08,2,neutral
+R10335,D1135,Maule,Particular,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-06-01,2,neutral
+R10336,D1136,Biobío,Municipal,Escalamiento,La capacitación inicial fue muy clara y práctica.,2024-01-02,4,positivo
+R10337,D1137,Araucanía,Municipal,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-04-15,2,positivo
+R10338,D1138,Ñuble,Rural,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (seguimiento).",2024-02-16,5,neutral
+R10339,D1139,Metropolitana,Particular,Consolidación,Los resultados de lectura han mejorado notablemente. (aprendizaje).,2024-08-26,3,positivo
+R10340,D1140,Valparaíso,Particular,Consolidación,Los resultados de lectura han mejorado notablemente. (evaluación).,2024-10-28,2,positivo
+R10341,D1141,Araucanía,Rural,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (familias).",2024-02-10,4,neutral
+R10342,D1142,Biobío,Subvencionado,Implementación,"El seguimiento fue irregular y la comunicación tardía. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (aprendizaje).",2024-04-08,2,negativo
+R10343,D1143,Coquimbo,Particular,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. (motivación).,2024-02-14,4,positivo
+R10344,D1144,Antofagasta,Rural,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Destaco la buena disposición de los docentes involucrados. (capacitación).",2024-07-31,2,neutral
+R10345,D1145,Valparaíso,Municipal,Piloto,Las familias están más involucradas gracias al programa.,2024-05-26,5,positivo
+R10346,D1146,Metropolitana,Subvencionado,Escalamiento,Hubo dificultades técnicas con los recursos digitales. Se valora el acompañamiento continuo del equipo técnico. (familias).,2024-07-25,2,negativo
+R10347,D1147,Araucanía,Municipal,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (implementación).,2024-05-17,3,neutral
+R10348,D1148,Valparaíso,Subvencionado,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (familias).,2024-06-02,4,positivo
+R10349,D1149,Valparaíso,Subvencionado,Consolidación,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico.,2024-04-18,4,negativo
+R10350,D1150,Antofagasta,Subvencionado,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-06-08,5,neutral
+R10351,D1151,Araucanía,Municipal,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (acompañamiento).",2024-01-17,4,neutral
+R10352,D1152,Antofagasta,Rural,Piloto,Los resultados de lectura han mejorado notablemente. (aprendizaje).,2024-12-14,1,positivo
+R10353,D1153,Antofagasta,Particular,Escalamiento,La capacitación inicial fue muy clara y práctica. (familias).,2024-03-24,3,positivo
+R10354,D1154,Araucanía,Subvencionado,Implementación,"La comunicación con el equipo técnico ha sido adecuada. Además, se observó una mejora en el clima escolar. (recursos).",2024-12-12,2,neutral
+R10355,D1155,Metropolitana,Rural,Implementación,La capacitación inicial fue muy clara y práctica.,2024-11-27,2,positivo
+R10356,D1156,Coquimbo,Rural,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Destaco la buena disposición de los docentes involucrados.",2024-06-27,4,neutral
+R10357,D1157,Antofagasta,Particular,Escalamiento,La capacitación inicial fue muy clara y práctica. Se valora el acompañamiento continuo del equipo técnico. (capacitación).,2024-06-01,1,positivo
+R10358,D1158,Coquimbo,Particular,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse.",2024-04-06,2,neutral
+R10359,D1159,Maule,Particular,Implementación,Algunos docentes aún se están adaptando a la metodología.,2024-01-14,4,neutral
+R10360,D1160,Araucanía,Particular,Implementación,Escasez de materiales impresos en algunas escuelas. (materiales).,2024-12-17,5,negativo
+R10361,D1161,Antofagasta,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-12-02,5,neutral
+R10362,D1162,Antofagasta,Subvencionado,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-12-01,1,positivo
+R10363,D1163,Los Lagos,Particular,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (implementación).",2024-08-25,1,positivo
+R10364,D1164,Valparaíso,Rural,Implementación,La comunicación con el equipo técnico ha sido adecuada.,2024-09-13,1,neutral
+R10365,D1165,Biobío,Subvencionado,Escalamiento,Hubo dificultades técnicas con los recursos digitales. (motivación).,2024-07-28,5,negativo
+R10366,D1166,Ñuble,Particular,Implementación,"Hubo dificultades técnicas con los recursos digitales. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-06-09,1,negativo
+R10367,D1167,Ñuble,Municipal,Implementación,"Los resultados de lectura han mejorado notablemente. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (recursos).",2024-11-10,4,positivo
+R10368,D1168,Metropolitana,Subvencionado,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (capacitación).",2024-01-08,3,neutral
+R10369,D1169,Araucanía,Subvencionado,Escalamiento,"Los docentes no recibieron suficiente acompañamiento. Además, se observó una mejora en el clima escolar.",2024-06-08,2,negativo
+R10370,D1170,Coquimbo,Particular,Consolidación,Las familias están más involucradas gracias al programa. (materiales).,2024-09-23,5,positivo
+R10371,D1171,Los Lagos,Rural,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-04-06,2,neutral
+R10372,D1172,Araucanía,Municipal,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. (motivación).,2024-03-04,3,negativo
+R10373,D1173,Metropolitana,Municipal,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Destaco la buena disposición de los docentes involucrados.",2024-11-30,1,neutral
+R10374,D1174,Ñuble,Subvencionado,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (docentes).,2024-12-21,1,positivo
+R10375,D1175,Biobío,Rural,Piloto,El uso de materiales digitales ha sido muy beneficioso. Destaco la buena disposición de los docentes involucrados.,2024-09-18,5,positivo
+R10376,D1176,Coquimbo,Subvencionado,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. (acompañamiento).,2024-12-26,4,positivo
+R10377,D1177,Ñuble,Particular,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-01-02,1,positivo
+R10378,D1178,Biobío,Municipal,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-02-21,3,neutral
+R10379,D1179,Metropolitana,Municipal,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (aprendizaje).",2024-01-21,3,neutral
+R10380,D1180,Metropolitana,Subvencionado,Implementación,"El uso de materiales digitales ha sido muy beneficioso. Además, se observó una mejora en el clima escolar. (materiales).",2024-06-17,3,positivo
+R10381,D1181,Biobío,Municipal,Consolidación,"Los docentes no recibieron suficiente acompañamiento. Además, se observó una mejora en el clima escolar. (implementación).",2024-07-23,4,negativo
+R10382,D1182,Biobío,Municipal,Implementación,La capacitación inicial fue muy clara y práctica. (coordinación).,2024-12-22,1,positivo
+R10383,D1183,Ñuble,Rural,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. Se valora el acompañamiento continuo del equipo técnico.,2024-11-08,4,negativo
+R10384,D1184,Valparaíso,Rural,Consolidación,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-01-24,1,negativo
+R10385,D1185,Los Lagos,Municipal,Consolidación,"Los resultados de lectura han mejorado notablemente. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-12-04,2,positivo
+R10386,D1186,Metropolitana,Subvencionado,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (materiales).,2024-09-10,2,neutral
+R10387,D1187,Metropolitana,Subvencionado,Consolidación,La capacitación inicial fue muy clara y práctica. Destaco la buena disposición de los docentes involucrados.,2024-07-25,2,positivo
+R10388,D1188,Ñuble,Particular,Piloto,La capacitación inicial fue muy clara y práctica. (familias).,2024-09-11,1,positivo
+R10389,D1189,Coquimbo,Subvencionado,Consolidación,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar.",2024-06-23,3,positivo
+R10390,D1190,Los Lagos,Rural,Piloto,Los resultados aún no reflejan los esfuerzos del equipo. Se valora el acompañamiento continuo del equipo técnico. (familias).,2024-02-19,2,negativo
+R10391,D1191,Coquimbo,Particular,Piloto,Los resultados de lectura han mejorado notablemente.,2024-01-24,2,positivo
+R10392,D1192,Araucanía,Subvencionado,Piloto,La comunicación con el equipo técnico ha sido adecuada. (docentes).,2024-07-20,2,neutral
+R10393,D1193,Metropolitana,Municipal,Consolidación,Algunos docentes aún se están adaptando a la metodología. (coordinación).,2024-08-22,5,neutral
+R10394,D1194,Antofagasta,Rural,Consolidación,El tiempo destinado no alcanza para completar las actividades. (materiales).,2024-09-17,2,negativo
+R10395,D1195,Los Lagos,Rural,Consolidación,Algunos docentes aún se están adaptando a la metodología. (seguimiento).,2024-11-07,2,neutral
+R10396,D1196,Biobío,Rural,Escalamiento,Los resultados de lectura han mejorado notablemente. (motivación).,2024-12-25,5,positivo
+R10397,D1197,Araucanía,Subvencionado,Escalamiento,El seguimiento fue irregular y la comunicación tardía. (acompañamiento).,2024-12-17,3,negativo
+R10398,D1198,Biobío,Particular,Piloto,El tiempo destinado no alcanza para completar las actividades.,2024-06-29,5,negativo
+R10399,D1199,Antofagasta,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-01-07,5,neutral
+R10400,D1200,Coquimbo,Particular,Implementación,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar. (recursos).",2024-02-01,3,positivo
+R10401,D1001,Antofagasta,Rural,Implementación,Las familias están más involucradas gracias al programa. Se valora el acompañamiento continuo del equipo técnico. (resultados).,2024-09-18,3,positivo
+R10402,D1002,Antofagasta,Municipal,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. (implementación).",2024-05-08,2,neutral
+R10403,D1003,Los Lagos,Subvencionado,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-05-30,4,neutral
+R10404,D1004,Valparaíso,Rural,Piloto,"El uso de materiales digitales ha sido muy beneficioso. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-08-07,3,positivo
+R10405,D1005,Biobío,Municipal,Implementación,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados. (aprendizaje).,2024-06-14,5,neutral
+R10406,D1006,Ñuble,Particular,Piloto,El uso de materiales digitales ha sido muy beneficioso.,2024-12-28,3,positivo
+R10407,D1007,Biobío,Rural,Consolidación,Algunos docentes aún se están adaptando a la metodología.,2024-02-17,3,neutral
+R10408,D1008,Araucanía,Rural,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (estudiantes).",2024-02-28,3,positivo
+R10409,D1009,Metropolitana,Particular,Consolidación,La comunicación con el equipo técnico ha sido adecuada.,2024-02-28,4,neutral
+R10410,D1010,Ñuble,Municipal,Escalamiento,El uso de materiales digitales ha sido muy beneficioso. Destaco la buena disposición de los docentes involucrados. (aprendizaje).,2024-11-29,2,positivo
+R10411,D1011,Valparaíso,Subvencionado,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (capacitación).,2024-12-16,4,positivo
+R10412,D1012,Maule,Municipal,Implementación,El tiempo destinado no alcanza para completar las actividades.,2024-01-13,4,negativo
+R10413,D1013,Antofagasta,Municipal,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Además, se observó una mejora en el clima escolar. (docentes).",2024-05-12,4,neutral
+R10414,D1014,Valparaíso,Municipal,Piloto,El uso de materiales digitales ha sido muy beneficioso. (seguimiento).,2024-10-26,1,positivo
+R10415,D1015,Valparaíso,Particular,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Además, se observó una mejora en el clima escolar. (estudiantes).",2024-07-14,4,neutral
+R10416,D1016,Maule,Particular,Implementación,Faltó mayor claridad en los objetivos al inicio de la implementación. (motivación).,2024-06-01,3,negativo
+R10417,D1017,Metropolitana,Municipal,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación. (evaluación).,2024-10-02,5,negativo
+R10418,D1018,Biobío,Subvencionado,Implementación,Escasez de materiales impresos en algunas escuelas. Destaco la buena disposición de los docentes involucrados. (motivación).,2024-11-11,3,negativo
+R10419,D1019,Antofagasta,Rural,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (materiales).",2024-05-28,1,positivo
+R10420,D1020,Los Lagos,Subvencionado,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (implementación).",2024-02-21,3,positivo
+R10421,D1021,Biobío,Particular,Escalamiento,Algunos docentes aún se están adaptando a la metodología. Se valora el acompañamiento continuo del equipo técnico. (estudiantes).,2024-08-07,2,neutral
+R10422,D1022,Maule,Particular,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-03-09,3,positivo
+R10423,D1023,Ñuble,Municipal,Implementación,Hubo dificultades técnicas con los recursos digitales.,2024-11-26,5,negativo
+R10424,D1024,Coquimbo,Municipal,Piloto,Los resultados de lectura han mejorado notablemente. (acompañamiento).,2024-01-10,5,positivo
+R10425,D1025,Araucanía,Municipal,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-10-05,5,neutral
+R10426,D1026,Coquimbo,Subvencionado,Consolidación,"Algunos docentes aún se están adaptando a la metodología. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-13,5,neutral
+R10427,D1027,Biobío,Subvencionado,Consolidación,Los resultados de lectura han mejorado notablemente.,2024-03-22,2,positivo
+R10428,D1028,Ñuble,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-04-22,4,neutral
+R10429,D1029,Antofagasta,Particular,Consolidación,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar.",2024-08-28,4,positivo
+R10430,D1030,Coquimbo,Subvencionado,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación. (docentes).,2024-11-30,4,negativo
+R10431,D1031,Maule,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (docentes).,2024-06-29,3,positivo
+R10432,D1032,Ñuble,Subvencionado,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (motivación).",2024-02-09,5,neutral
+R10433,D1033,Araucanía,Rural,Escalamiento,"Algunos docentes aún se están adaptando a la metodología. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (evaluación).",2024-02-28,4,neutral
+R10434,D1034,Maule,Municipal,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-01-23,2,neutral
+R10435,D1035,Biobío,Municipal,Implementación,"Algunos docentes aún se están adaptando a la metodología. Además, se observó una mejora en el clima escolar.",2024-05-12,2,neutral
+R10436,D1036,Coquimbo,Municipal,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (capacitación).",2024-08-17,5,neutral
+R10437,D1037,Biobío,Subvencionado,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (coordinación).,2024-03-26,3,negativo
+R10438,D1038,Biobío,Municipal,Piloto,Los docentes no recibieron suficiente acompañamiento. (seguimiento).,2024-04-13,5,negativo
+R10439,D1039,Valparaíso,Subvencionado,Consolidación,Los docentes no recibieron suficiente acompañamiento.,2024-11-10,5,negativo
+R10440,D1040,Valparaíso,Rural,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-11-04,5,positivo
+R10441,D1041,Los Lagos,Municipal,Consolidación,Los resultados aún no reflejan los esfuerzos del equipo. (coordinación).,2024-04-27,4,negativo
+R10442,D1042,Ñuble,Subvencionado,Piloto,"Hubo dificultades técnicas con los recursos digitales. Además, se observó una mejora en el clima escolar. (docentes).",2024-05-25,5,negativo
+R10443,D1043,Metropolitana,Municipal,Piloto,"Hubo dificultades técnicas con los recursos digitales. Además, se observó una mejora en el clima escolar.",2024-07-11,2,negativo
+R10444,D1044,Coquimbo,Particular,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. (coordinación).",2024-10-16,3,neutral
+R10445,D1045,Biobío,Particular,Consolidación,"La comunicación con el equipo técnico ha sido adecuada. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-05-09,3,neutral
+R10446,D1046,Valparaíso,Subvencionado,Consolidación,"La comunicación con el equipo técnico ha sido adecuada. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-12-24,2,neutral
+R10447,D1047,Biobío,Rural,Piloto,Las familias están más involucradas gracias al programa. (materiales).,2024-02-16,2,positivo
+R10448,D1048,Los Lagos,Municipal,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (resultados).",2024-07-15,4,neutral
+R10449,D1049,Biobío,Rural,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-01-06,2,neutral
+R10450,D1050,Biobío,Municipal,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (resultados).,2024-05-02,1,negativo
+R10451,D1051,Los Lagos,Rural,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación.,2024-10-27,2,negativo
+R10452,D1052,Antofagasta,Particular,Escalamiento,La comunicación con el equipo técnico ha sido adecuada.,2024-06-26,3,neutral
+R10453,D1053,Coquimbo,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (capacitación).",2024-09-16,1,positivo
+R10454,D1054,Coquimbo,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-07-12,5,neutral
+R10455,D1055,Ñuble,Rural,Piloto,Algunos docentes aún se están adaptando a la metodología.,2024-09-03,1,neutral
+R10456,D1056,Araucanía,Particular,Consolidación,La capacitación inicial fue muy clara y práctica.,2024-06-29,5,positivo
+R10457,D1057,Maule,Particular,Piloto,La comunicación con el equipo técnico ha sido adecuada. (tiempo).,2024-10-10,2,neutral
+R10458,D1058,Ñuble,Subvencionado,Implementación,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados. (acompañamiento).",2024-05-03,3,neutral
+R10459,D1059,Los Lagos,Subvencionado,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-03-02,1,positivo
+R10460,D1060,Ñuble,Particular,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (materiales).,2024-09-09,5,neutral
+R10461,D1061,Metropolitana,Rural,Consolidación,Hubo dificultades técnicas con los recursos digitales. Destaco la buena disposición de los docentes involucrados. (motivación).,2024-10-03,1,negativo
+R10462,D1062,Ñuble,Municipal,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-06-10,1,neutral
+R10463,D1063,Biobío,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (docentes).",2024-05-17,4,positivo
+R10464,D1064,Los Lagos,Particular,Consolidación,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico. (coordinación).,2024-05-23,4,negativo
+R10465,D1065,Valparaíso,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-10-11,4,positivo
+R10466,D1066,Biobío,Rural,Consolidación,"El tiempo destinado no alcanza para completar las actividades. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (capacitación).",2024-03-09,5,negativo
+R10467,D1067,Maule,Municipal,Implementación,"Los recursos son suficientes, pero podrían actualizarse. (materiales).",2024-01-31,2,neutral
+R10468,D1068,Coquimbo,Particular,Escalamiento,Hubo dificultades técnicas con los recursos digitales. (implementación).,2024-10-13,5,negativo
+R10469,D1069,Antofagasta,Subvencionado,Escalamiento,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico. (acompañamiento).,2024-06-30,3,negativo
+R10470,D1070,Maule,Particular,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (tiempo).",2024-11-19,2,neutral
+R10471,D1071,Valparaíso,Municipal,Implementación,El seguimiento fue irregular y la comunicación tardía. (seguimiento).,2024-06-24,2,negativo
+R10472,D1072,Maule,Particular,Consolidación,El uso de materiales digitales ha sido muy beneficioso. Destaco la buena disposición de los docentes involucrados.,2024-07-04,5,positivo
+R10473,D1073,Biobío,Subvencionado,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (capacitación).",2024-12-24,1,neutral
+R10474,D1074,Ñuble,Municipal,Piloto,"La capacitación inicial fue muy clara y práctica. Además, se observó una mejora en el clima escolar.",2024-07-22,5,positivo
+R10475,D1075,Coquimbo,Subvencionado,Implementación,"Faltó mayor claridad en los objetivos al inicio de la implementación. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (seguimiento).",2024-05-25,4,negativo
+R10476,D1076,Los Lagos,Particular,Consolidación,Algunos docentes aún se están adaptando a la metodología. (materiales).,2024-08-27,5,neutral
+R10477,D1077,Antofagasta,Subvencionado,Consolidación,Los docentes no recibieron suficiente acompañamiento.,2024-11-19,5,negativo
+R10478,D1078,Ñuble,Subvencionado,Piloto,La comunicación con el equipo técnico ha sido adecuada. (logística).,2024-08-14,3,neutral
+R10479,D1079,Los Lagos,Particular,Consolidación,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar. (motivación).",2024-09-30,1,positivo
+R10480,D1080,Maule,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (capacitación).",2024-01-04,5,neutral
+R10481,D1081,Biobío,Rural,Consolidación,La capacitación inicial fue muy clara y práctica. (resultados).,2024-04-22,3,positivo
+R10482,D1082,Maule,Subvencionado,Piloto,El uso de materiales digitales ha sido muy beneficioso. Destaco la buena disposición de los docentes involucrados. (docentes).,2024-04-03,2,positivo
+R10483,D1083,Araucanía,Particular,Piloto,El uso de materiales digitales ha sido muy beneficioso. (familias).,2024-03-18,1,positivo
+R10484,D1084,Ñuble,Municipal,Implementación,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar. (motivación).",2024-02-16,2,negativo
+R10485,D1085,Ñuble,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-12-22,1,positivo
+R10486,D1086,Maule,Municipal,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (docentes).,2024-04-02,2,positivo
+R10487,D1087,Valparaíso,Subvencionado,Consolidación,Escasez de materiales impresos en algunas escuelas.,2024-08-14,2,negativo
+R10488,D1088,Ñuble,Rural,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-06-14,2,neutral
+R10489,D1089,Coquimbo,Rural,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (evaluación).",2024-04-11,3,neutral
+R10490,D1090,Araucanía,Rural,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo.,2024-01-08,2,negativo
+R10491,D1091,Ñuble,Subvencionado,Escalamiento,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (materiales).",2024-02-15,2,negativo
+R10492,D1092,Metropolitana,Particular,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (materiales).,2024-12-25,5,positivo
+R10493,D1093,Ñuble,Subvencionado,Piloto,El tiempo destinado no alcanza para completar las actividades. (logística).,2024-12-18,4,negativo
+R10494,D1094,Antofagasta,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (aprendizaje).",2024-04-07,5,positivo
+R10495,D1095,Valparaíso,Subvencionado,Consolidación,Los resultados de lectura han mejorado notablemente. Se valora el acompañamiento continuo del equipo técnico. (recursos).,2024-05-31,3,positivo
+R10496,D1096,Metropolitana,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Se valora el acompañamiento continuo del equipo técnico.",2024-06-13,1,neutral
+R10497,D1097,Antofagasta,Subvencionado,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (familias).",2024-06-14,4,neutral
+R10498,D1098,Biobío,Municipal,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Además, se observó una mejora en el clima escolar. (motivación).",2024-02-24,4,neutral
+R10499,D1099,Ñuble,Particular,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-07-06,2,positivo
+R10500,D1100,Valparaíso,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-07-03,5,neutral
+R10501,D1101,Metropolitana,Particular,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-02-06,3,neutral
+R10502,D1102,Antofagasta,Rural,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (resultados).",2024-04-08,5,positivo
+R10503,D1103,Valparaíso,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (coordinación).",2024-12-25,4,neutral
+R10504,D1104,Biobío,Rural,Escalamiento,El tiempo destinado no alcanza para completar las actividades. (implementación).,2024-06-10,5,negativo
+R10505,D1105,Los Lagos,Subvencionado,Implementación,Escasez de materiales impresos en algunas escuelas. (coordinación).,2024-07-11,5,negativo
+R10506,D1106,Metropolitana,Municipal,Escalamiento,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico. (seguimiento).,2024-11-01,1,negativo
+R10507,D1107,Metropolitana,Particular,Implementación,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (implementación).",2024-02-18,1,neutral
+R10508,D1108,Araucanía,Subvencionado,Escalamiento,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados.,2024-06-02,1,neutral
+R10509,D1109,Los Lagos,Rural,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-09-06,5,neutral
+R10510,D1110,Valparaíso,Municipal,Escalamiento,Faltó mayor claridad en los objetivos al inicio de la implementación. (seguimiento).,2024-06-27,4,negativo
+R10511,D1111,Maule,Municipal,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (capacitación).",2024-09-25,1,neutral
+R10512,D1112,Ñuble,Municipal,Implementación,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (seguimiento).",2024-08-09,3,positivo
+R10513,D1113,Antofagasta,Rural,Escalamiento,"El tiempo destinado no alcanza para completar las actividades. Además, se observó una mejora en el clima escolar. (materiales).",2024-02-13,4,negativo
+R10514,D1114,Ñuble,Rural,Implementación,"La comunicación con el equipo técnico ha sido adecuada. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (acompañamiento).",2024-10-14,5,neutral
+R10515,D1115,Los Lagos,Municipal,Piloto,"Los docentes no recibieron suficiente acompañamiento. Además, se observó una mejora en el clima escolar. (coordinación).",2024-12-09,4,negativo
+R10516,D1116,Coquimbo,Subvencionado,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados. (capacitación).",2024-11-11,4,neutral
+R10517,D1117,Biobío,Municipal,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (logística).",2024-01-28,2,neutral
+R10518,D1118,Metropolitana,Particular,Piloto,El tiempo destinado no alcanza para completar las actividades.,2024-06-05,4,negativo
+R10519,D1119,Antofagasta,Rural,Implementación,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (docentes).",2024-12-21,1,neutral
+R10520,D1120,Coquimbo,Subvencionado,Escalamiento,El uso de materiales digitales ha sido muy beneficioso. (materiales).,2024-01-28,4,positivo
+R10521,D1121,Los Lagos,Municipal,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Destaco la buena disposición de los docentes involucrados.",2024-05-29,4,neutral
+R10522,D1122,Los Lagos,Rural,Piloto,La capacitación inicial fue muy clara y práctica.,2024-04-05,2,positivo
+R10523,D1123,Metropolitana,Subvencionado,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-06-19,4,neutral
+R10524,D1124,Araucanía,Particular,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados. (estudiantes).",2024-11-16,3,positivo
+R10525,D1125,Coquimbo,Subvencionado,Implementación,Los resultados aún no reflejan los esfuerzos del equipo.,2024-06-23,4,negativo
+R10526,D1126,Maule,Subvencionado,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (resultados).",2024-08-06,3,neutral
+R10527,D1127,Antofagasta,Subvencionado,Implementación,Escasez de materiales impresos en algunas escuelas. (motivación).,2024-06-07,5,negativo
+R10528,D1128,Biobío,Subvencionado,Escalamiento,Hubo dificultades técnicas con los recursos digitales.,2024-02-04,5,negativo
+R10529,D1129,Biobío,Municipal,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. Destaco la buena disposición de los docentes involucrados.,2024-07-30,4,neutral
+R10530,D1130,Coquimbo,Subvencionado,Implementación,El uso de materiales digitales ha sido muy beneficioso.,2024-02-24,2,positivo
+R10531,D1131,Araucanía,Subvencionado,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-12-17,1,positivo
+R10532,D1132,Los Lagos,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (familias).,2024-09-08,4,positivo
+R10533,D1133,Metropolitana,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Se valora el acompañamiento continuo del equipo técnico.",2024-04-23,2,positivo
+R10534,D1134,Ñuble,Particular,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-05-06,4,negativo
+R10535,D1135,Los Lagos,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-09-23,1,neutral
+R10536,D1136,Metropolitana,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. (seguimiento).",2024-04-07,3,neutral
+R10537,D1137,Maule,Particular,Piloto,"Los recursos son suficientes, pero podrían actualizarse. (recursos).",2024-12-19,5,neutral
+R10538,D1138,Biobío,Subvencionado,Consolidación,Hubo dificultades técnicas con los recursos digitales. (evaluación).,2024-07-30,3,negativo
+R10539,D1139,Araucanía,Rural,Piloto,Algunos docentes aún se están adaptando a la metodología.,2024-05-08,3,neutral
+R10540,D1140,Valparaíso,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada.,2024-12-27,4,neutral
+R10541,D1141,Maule,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. (recursos).",2024-03-28,3,neutral
+R10542,D1142,Biobío,Municipal,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (motivación).,2024-06-06,3,neutral
+R10543,D1143,Araucanía,Municipal,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (motivación).",2024-01-07,4,neutral
+R10544,D1144,Araucanía,Subvencionado,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (familias).",2024-08-20,4,neutral
+R10545,D1145,Antofagasta,Subvencionado,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (docentes).",2024-04-04,2,neutral
+R10546,D1146,Coquimbo,Particular,Piloto,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar.",2024-01-26,1,positivo
+R10547,D1147,Antofagasta,Subvencionado,Consolidación,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados.,2024-10-23,3,neutral
+R10548,D1148,Valparaíso,Rural,Piloto,Faltó mayor claridad en los objetivos al inicio de la implementación. (seguimiento).,2024-05-29,4,negativo
+R10549,D1149,Antofagasta,Subvencionado,Implementación,El uso de materiales digitales ha sido muy beneficioso. (coordinación).,2024-11-09,1,positivo
+R10550,D1150,Ñuble,Particular,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (tiempo).,2024-11-07,3,positivo
+R10551,D1151,Ñuble,Rural,Consolidación,Las familias están más involucradas gracias al programa. (motivación).,2024-04-02,5,positivo
+R10552,D1152,Ñuble,Municipal,Implementación,Los resultados de lectura han mejorado notablemente. (capacitación).,2024-11-11,4,positivo
+R10553,D1153,Coquimbo,Particular,Piloto,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (acompañamiento).",2024-06-06,3,neutral
+R10554,D1154,Los Lagos,Rural,Piloto,"Los recursos son suficientes, pero podrían actualizarse. (implementación).",2024-03-30,2,neutral
+R10555,D1155,Metropolitana,Subvencionado,Consolidación,Los resultados de lectura han mejorado notablemente. (familias).,2024-03-20,4,positivo
+R10556,D1156,Metropolitana,Particular,Escalamiento,Los docentes no recibieron suficiente acompañamiento. (coordinación).,2024-10-11,5,negativo
+R10557,D1157,Los Lagos,Municipal,Implementación,Las familias están más involucradas gracias al programa.,2024-05-23,1,positivo
+R10558,D1158,Maule,Subvencionado,Piloto,La capacitación inicial fue muy clara y práctica.,2024-06-06,3,positivo
+R10559,D1159,Los Lagos,Rural,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. (resultados).",2024-04-20,5,neutral
+R10560,D1160,Valparaíso,Rural,Piloto,"Los estudiantes muestran un gran interés en las actividades propuestas. Además, se observó una mejora en el clima escolar.",2024-09-04,5,positivo
+R10561,D1161,Antofagasta,Particular,Escalamiento,Los resultados de lectura han mejorado notablemente.,2024-03-14,1,positivo
+R10562,D1162,Ñuble,Rural,Piloto,Los docentes no recibieron suficiente acompañamiento. (materiales).,2024-01-03,3,negativo
+R10563,D1163,Los Lagos,Rural,Piloto,El seguimiento fue irregular y la comunicación tardía.,2024-02-22,5,negativo
+R10564,D1164,Araucanía,Particular,Implementación,El seguimiento fue irregular y la comunicación tardía. Destaco la buena disposición de los docentes involucrados.,2024-04-08,3,negativo
+R10565,D1165,Coquimbo,Subvencionado,Implementación,Los resultados de lectura han mejorado notablemente.,2024-05-20,1,positivo
+R10566,D1166,Antofagasta,Particular,Escalamiento,Las familias están más involucradas gracias al programa. (logística).,2024-03-13,3,positivo
+R10567,D1167,Biobío,Municipal,Consolidación,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados. (materiales).,2024-12-11,1,neutral
+R10568,D1168,Los Lagos,Particular,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico. (aprendizaje).,2024-04-11,5,positivo
+R10569,D1169,Ñuble,Municipal,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (tiempo).,2024-06-07,4,positivo
+R10570,D1170,Maule,Subvencionado,Escalamiento,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados.,2024-06-15,4,neutral
+R10571,D1171,Biobío,Particular,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (aprendizaje).",2024-11-05,5,neutral
+R10572,D1172,Valparaíso,Particular,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-06-03,5,positivo
+R10573,D1173,Antofagasta,Subvencionado,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-07-15,1,neutral
+R10574,D1174,Los Lagos,Subvencionado,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (coordinación).,2024-12-05,1,positivo
+R10575,D1175,Los Lagos,Municipal,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (aprendizaje).,2024-03-31,3,neutral
+R10576,D1176,Maule,Particular,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación.,2024-11-26,1,negativo
+R10577,D1177,Biobío,Rural,Escalamiento,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar.",2024-07-18,5,positivo
+R10578,D1178,Maule,Particular,Piloto,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados. (estudiantes).,2024-10-25,1,neutral
+R10579,D1179,Metropolitana,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (estudiantes).",2024-01-01,5,neutral
+R10580,D1180,Araucanía,Rural,Consolidación,Escasez de materiales impresos en algunas escuelas. Destaco la buena disposición de los docentes involucrados.,2024-11-16,3,negativo
+R10581,D1181,Ñuble,Subvencionado,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-10-11,4,neutral
+R10582,D1182,Biobío,Municipal,Piloto,Escasez de materiales impresos en algunas escuelas. (motivación).,2024-11-27,1,negativo
+R10583,D1183,Biobío,Municipal,Implementación,La capacitación inicial fue muy clara y práctica.,2024-11-24,4,positivo
+R10584,D1184,Biobío,Rural,Consolidación,Los resultados aún no reflejan los esfuerzos del equipo.,2024-10-09,4,negativo
+R10585,D1185,Antofagasta,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (resultados).",2024-10-06,5,positivo
+R10586,D1186,Valparaíso,Rural,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-03-13,5,positivo
+R10587,D1187,Antofagasta,Municipal,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. (tiempo).,2024-08-29,1,negativo
+R10588,D1188,Los Lagos,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (materiales).",2024-08-20,5,neutral
+R10589,D1189,Coquimbo,Subvencionado,Piloto,Los docentes no recibieron suficiente acompañamiento. (estudiantes).,2024-12-21,5,negativo
+R10590,D1190,Biobío,Municipal,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (familias).,2024-11-15,1,neutral
+R10591,D1191,Coquimbo,Particular,Implementación,"Los estudiantes muestran un gran interés en las actividades propuestas. Además, se observó una mejora en el clima escolar.",2024-11-11,3,positivo
+R10592,D1192,Biobío,Rural,Escalamiento,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar.",2024-03-30,3,positivo
+R10593,D1193,Metropolitana,Particular,Piloto,El tiempo destinado no alcanza para completar las actividades.,2024-03-15,5,negativo
+R10594,D1194,Maule,Rural,Implementación,El tiempo destinado no alcanza para completar las actividades.,2024-12-04,4,negativo
+R10595,D1195,Valparaíso,Municipal,Implementación,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados. (docentes).,2024-08-25,4,neutral
+R10596,D1196,Antofagasta,Subvencionado,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-12-15,4,neutral
+R10597,D1197,Ñuble,Rural,Escalamiento,Algunos docentes aún se están adaptando a la metodología. (estudiantes).,2024-09-28,1,neutral
+R10598,D1198,Maule,Particular,Escalamiento,Las familias están más involucradas gracias al programa.,2024-05-18,3,positivo
+R10599,D1199,Araucanía,Particular,Implementación,Escasez de materiales impresos en algunas escuelas. (resultados).,2024-06-09,5,negativo
+R10600,D1200,Antofagasta,Municipal,Consolidación,Los estudiantes muestran un gran interés en las actividades propuestas. (evaluación).,2024-06-28,2,positivo
+R10601,D1001,Metropolitana,Subvencionado,Piloto,"Los recursos son suficientes, pero podrían actualizarse. Además, se observó una mejora en el clima escolar.",2024-12-28,1,neutral
+R10602,D1002,Biobío,Particular,Escalamiento,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-08-27,1,positivo
+R10603,D1003,Los Lagos,Particular,Implementación,"Los recursos son suficientes, pero podrían actualizarse.",2024-02-07,3,neutral
+R10604,D1004,Biobío,Rural,Piloto,"Hubo dificultades técnicas con los recursos digitales. Además, se observó una mejora en el clima escolar. (docentes).",2024-09-08,2,negativo
+R10605,D1005,Araucanía,Municipal,Consolidación,Algunos docentes aún se están adaptando a la metodología. (coordinación).,2024-05-12,1,neutral
+R10606,D1006,Metropolitana,Rural,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (aprendizaje).,2024-11-30,1,positivo
+R10607,D1007,Maule,Municipal,Consolidación,"El seguimiento fue irregular y la comunicación tardía. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-01,4,negativo
+R10608,D1008,Antofagasta,Subvencionado,Piloto,La comunicación con el equipo técnico ha sido adecuada.,2024-07-15,4,neutral
+R10609,D1009,Maule,Municipal,Piloto,Las familias están más involucradas gracias al programa. (estudiantes).,2024-07-06,5,positivo
+R10610,D1010,Coquimbo,Subvencionado,Implementación,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico.,2024-10-10,1,negativo
+R10611,D1011,Los Lagos,Rural,Piloto,El seguimiento fue irregular y la comunicación tardía. Se valora el acompañamiento continuo del equipo técnico.,2024-11-19,4,negativo
+R10612,D1012,Araucanía,Rural,Consolidación,"Algunos docentes aún se están adaptando a la metodología. Además, se observó una mejora en el clima escolar.",2024-02-02,5,neutral
+R10613,D1013,Ñuble,Municipal,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-06-22,1,neutral
+R10614,D1014,Antofagasta,Subvencionado,Implementación,"El uso de materiales digitales ha sido muy beneficioso. Además, se observó una mejora en el clima escolar. (aprendizaje).",2024-02-06,1,positivo
+R10615,D1015,Araucanía,Subvencionado,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (materiales).",2024-03-29,1,neutral
+R10616,D1016,Valparaíso,Municipal,Piloto,Los resultados aún no reflejan los esfuerzos del equipo. (recursos).,2024-09-11,5,negativo
+R10617,D1017,Los Lagos,Municipal,Implementación,"El tiempo destinado no alcanza para completar las actividades. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (seguimiento).",2024-06-13,2,negativo
+R10618,D1018,Maule,Subvencionado,Escalamiento,"Los docentes no recibieron suficiente acompañamiento. Además, se observó una mejora en el clima escolar. (motivación).",2024-10-10,2,negativo
+R10619,D1019,Maule,Subvencionado,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-09-06,1,neutral
+R10620,D1020,Coquimbo,Rural,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-12-20,2,positivo
+R10621,D1021,Metropolitana,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico. (recursos).,2024-11-09,1,positivo
+R10622,D1022,Valparaíso,Municipal,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-10-03,5,neutral
+R10623,D1023,Araucanía,Municipal,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (materiales).,2024-12-16,4,positivo
+R10624,D1024,Coquimbo,Subvencionado,Consolidación,Algunos docentes aún se están adaptando a la metodología. (logística).,2024-05-08,3,neutral
+R10625,D1025,Biobío,Subvencionado,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Además, se observó una mejora en el clima escolar.",2024-09-05,5,neutral
+R10626,D1026,Maule,Subvencionado,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (implementación).",2024-04-27,1,positivo
+R10627,D1027,Maule,Subvencionado,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico.,2024-08-29,5,positivo
+R10628,D1028,Biobío,Rural,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Se valora el acompañamiento continuo del equipo técnico. (logística).",2024-11-19,3,neutral
+R10629,D1029,Metropolitana,Particular,Implementación,"El tiempo destinado no alcanza para completar las actividades. Además, se observó una mejora en el clima escolar.",2024-02-26,4,negativo
+R10630,D1030,Biobío,Subvencionado,Implementación,Algunos docentes aún se están adaptando a la metodología. (estudiantes).,2024-02-14,4,neutral
+R10631,D1031,Ñuble,Particular,Piloto,Hubo dificultades técnicas con los recursos digitales. (familias).,2024-08-07,2,negativo
+R10632,D1032,Biobío,Municipal,Consolidación,La capacitación inicial fue muy clara y práctica.,2024-01-23,1,positivo
+R10633,D1033,Ñuble,Municipal,Consolidación,El seguimiento fue irregular y la comunicación tardía. (seguimiento).,2024-09-10,2,negativo
+R10634,D1034,Biobío,Particular,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-05-02,1,positivo
+R10635,D1035,Metropolitana,Rural,Consolidación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-03-11,4,positivo
+R10636,D1036,Metropolitana,Municipal,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-12-19,3,positivo
+R10637,D1037,Valparaíso,Particular,Piloto,"Los recursos son suficientes, pero podrían actualizarse. (acompañamiento).",2024-09-20,3,neutral
+R10638,D1038,Los Lagos,Particular,Implementación,Faltó mayor claridad en los objetivos al inicio de la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-11-27,5,negativo
+R10639,D1039,Araucanía,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (implementación).",2024-10-24,2,neutral
+R10640,D1040,Antofagasta,Rural,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. Destaco la buena disposición de los docentes involucrados.,2024-01-28,1,negativo
+R10641,D1041,Ñuble,Particular,Consolidación,La capacitación inicial fue muy clara y práctica. (evaluación).,2024-11-13,3,positivo
+R10642,D1042,Valparaíso,Subvencionado,Consolidación,El seguimiento fue irregular y la comunicación tardía.,2024-02-14,1,negativo
+R10643,D1043,Valparaíso,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (docentes).",2024-03-18,2,positivo
+R10644,D1044,Antofagasta,Subvencionado,Consolidación,La comunicación con el equipo técnico ha sido adecuada. Se valora el acompañamiento continuo del equipo técnico.,2024-06-26,4,neutral
+R10645,D1045,Antofagasta,Particular,Consolidación,"La comunicación con el equipo técnico ha sido adecuada. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (resultados).",2024-10-23,3,neutral
+R10646,D1046,Antofagasta,Rural,Consolidación,"Los recursos son suficientes, pero podrían actualizarse.",2024-06-04,5,neutral
+R10647,D1047,Coquimbo,Municipal,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación. Destaco la buena disposición de los docentes involucrados. (logística).,2024-06-29,3,positivo
+R10648,D1048,Biobío,Subvencionado,Implementación,Algunos docentes aún se están adaptando a la metodología. (estudiantes).,2024-03-23,2,neutral
+R10649,D1049,Biobío,Subvencionado,Piloto,Los resultados de lectura han mejorado notablemente. (logística).,2024-12-06,3,positivo
+R10650,D1050,Metropolitana,Rural,Consolidación,"El tiempo destinado no alcanza para completar las actividades. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (evaluación).",2024-03-15,4,negativo
+R10651,D1051,Coquimbo,Rural,Escalamiento,El tiempo destinado no alcanza para completar las actividades. Destaco la buena disposición de los docentes involucrados.,2024-10-20,2,negativo
+R10652,D1052,Ñuble,Municipal,Implementación,El seguimiento fue irregular y la comunicación tardía. (evaluación).,2024-12-13,5,negativo
+R10653,D1053,Ñuble,Particular,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-06-16,1,positivo
+R10654,D1054,Araucanía,Municipal,Piloto,Algunos docentes aún se están adaptando a la metodología. (docentes).,2024-10-02,4,neutral
+R10655,D1055,Los Lagos,Municipal,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (familias).",2024-07-22,2,neutral
+R10656,D1056,Los Lagos,Particular,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados. (logística).",2024-10-14,1,neutral
+R10657,D1057,Coquimbo,Subvencionado,Consolidación,La capacitación inicial fue muy clara y práctica. (aprendizaje).,2024-07-31,2,positivo
+R10658,D1058,Valparaíso,Rural,Piloto,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (implementación).",2024-01-04,4,negativo
+R10659,D1059,Araucanía,Subvencionado,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. (motivación).",2024-05-28,5,neutral
+R10660,D1060,Araucanía,Municipal,Piloto,"Los recursos son suficientes, pero podrían actualizarse. (aprendizaje).",2024-03-19,3,neutral
+R10661,D1061,Maule,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (estudiantes).,2024-12-18,2,positivo
+R10662,D1062,Ñuble,Rural,Escalamiento,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Además, se observó una mejora en el clima escolar. (logística).",2024-11-17,4,positivo
+R10663,D1063,Biobío,Municipal,Implementación,"Los resultados aún no reflejan los esfuerzos del equipo. Además, se observó una mejora en el clima escolar.",2024-06-12,4,negativo
+R10664,D1064,Los Lagos,Municipal,Escalamiento,"El tiempo destinado no alcanza para completar las actividades. Además, se observó una mejora en el clima escolar. (coordinación).",2024-05-29,5,negativo
+R10665,D1065,Biobío,Municipal,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-10-05,3,neutral
+R10666,D1066,Coquimbo,Particular,Piloto,Los resultados aún no reflejan los esfuerzos del equipo.,2024-09-30,5,negativo
+R10667,D1067,Maule,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados. (familias).",2024-02-22,2,positivo
+R10668,D1068,Antofagasta,Municipal,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-08-23,1,positivo
+R10669,D1069,Los Lagos,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (estudiantes).",2024-11-01,5,positivo
+R10670,D1070,Araucanía,Subvencionado,Implementación,Escasez de materiales impresos en algunas escuelas. Destaco la buena disposición de los docentes involucrados. (evaluación).,2024-12-18,2,negativo
+R10671,D1071,Valparaíso,Municipal,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (evaluación).",2024-08-08,1,positivo
+R10672,D1072,Ñuble,Municipal,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. (materiales).,2024-01-23,1,positivo
+R10673,D1073,Araucanía,Subvencionado,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-12-09,3,positivo
+R10674,D1074,Los Lagos,Particular,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-09-13,5,positivo
+R10675,D1075,Coquimbo,Subvencionado,Piloto,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-02-20,2,positivo
+R10676,D1076,Ñuble,Municipal,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. (recursos).,2024-06-30,4,negativo
+R10677,D1077,Los Lagos,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Además, se observó una mejora en el clima escolar.",2024-02-26,5,neutral
+R10678,D1078,Valparaíso,Particular,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. Destaco la buena disposición de los docentes involucrados. (materiales).,2024-02-29,4,positivo
+R10679,D1079,Ñuble,Subvencionado,Consolidación,Las familias están más involucradas gracias al programa.,2024-05-28,4,positivo
+R10680,D1080,Los Lagos,Subvencionado,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-12-11,4,positivo
+R10681,D1081,Valparaíso,Municipal,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-07-21,4,neutral
+R10682,D1082,Biobío,Municipal,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-04-11,3,neutral
+R10683,D1083,Ñuble,Particular,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación. (coordinación).,2024-11-25,4,positivo
+R10684,D1084,Antofagasta,Particular,Implementación,El uso de materiales digitales ha sido muy beneficioso. (familias).,2024-08-20,1,positivo
+R10685,D1085,Biobío,Municipal,Piloto,La capacitación inicial fue muy clara y práctica.,2024-01-28,1,positivo
+R10686,D1086,Biobío,Particular,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. (implementación).",2024-02-09,5,neutral
+R10687,D1087,Ñuble,Particular,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (familias).,2024-10-03,5,negativo
+R10688,D1088,Valparaíso,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-06-10,4,positivo
+R10689,D1089,Biobío,Rural,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Destaco la buena disposición de los docentes involucrados.",2024-03-09,3,neutral
+R10690,D1090,Antofagasta,Rural,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (familias).",2024-10-14,2,neutral
+R10691,D1091,Los Lagos,Particular,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Se valora el acompañamiento continuo del equipo técnico.",2024-02-01,1,neutral
+R10692,D1092,Los Lagos,Rural,Piloto,Algunos docentes aún se están adaptando a la metodología. (capacitación).,2024-08-07,3,neutral
+R10693,D1093,Valparaíso,Municipal,Escalamiento,"Hubo dificultades técnicas con los recursos digitales. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (estudiantes).",2024-02-28,3,negativo
+R10694,D1094,Maule,Rural,Escalamiento,Las familias están más involucradas gracias al programa. Se valora el acompañamiento continuo del equipo técnico.,2024-01-11,4,positivo
+R10695,D1095,Ñuble,Municipal,Implementación,"Los recursos son suficientes, pero podrían actualizarse. Se valora el acompañamiento continuo del equipo técnico. (evaluación).",2024-06-21,4,neutral
+R10696,D1096,Araucanía,Rural,Piloto,La comunicación con el equipo técnico ha sido adecuada. Destaco la buena disposición de los docentes involucrados. (coordinación).,2024-10-01,2,neutral
+R10697,D1097,Valparaíso,Municipal,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico.,2024-05-19,1,positivo
+R10698,D1098,Coquimbo,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (tiempo).",2024-12-05,5,neutral
+R10699,D1099,Ñuble,Subvencionado,Piloto,La capacitación inicial fue muy clara y práctica.,2024-11-17,5,positivo
+R10700,D1100,Ñuble,Particular,Consolidación,Los docentes no recibieron suficiente acompañamiento.,2024-10-16,1,negativo
+R10701,D1101,Maule,Rural,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. (estudiantes).",2024-02-02,2,neutral
+R10702,D1102,Coquimbo,Subvencionado,Consolidación,Escasez de materiales impresos en algunas escuelas.,2024-05-02,1,negativo
+R10703,D1103,Maule,Municipal,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. Destaco la buena disposición de los docentes involucrados. (coordinación).,2024-03-22,3,positivo
+R10704,D1104,Metropolitana,Rural,Piloto,Los resultados de lectura han mejorado notablemente. (recursos).,2024-01-29,1,positivo
+R10705,D1105,Maule,Particular,Piloto,Los resultados de lectura han mejorado notablemente.,2024-07-22,2,positivo
+R10706,D1106,Antofagasta,Particular,Consolidación,Las familias están más involucradas gracias al programa.,2024-02-16,2,positivo
+R10707,D1107,Araucanía,Rural,Implementación,"Los recursos son suficientes, pero podrían actualizarse. Se valora el acompañamiento continuo del equipo técnico.",2024-03-14,1,neutral
+R10708,D1108,Ñuble,Particular,Piloto,Los resultados de lectura han mejorado notablemente. (materiales).,2024-06-11,5,positivo
+R10709,D1109,Biobío,Particular,Consolidación,La comunicación con el equipo técnico ha sido adecuada. Destaco la buena disposición de los docentes involucrados.,2024-07-07,3,neutral
+R10710,D1110,Araucanía,Particular,Consolidación,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar.",2024-06-07,3,positivo
+R10711,D1111,Maule,Municipal,Consolidación,"El seguimiento fue irregular y la comunicación tardía. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-05-10,3,negativo
+R10712,D1112,Ñuble,Particular,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (recursos).,2024-01-18,3,positivo
+R10713,D1113,Los Lagos,Rural,Piloto,Los resultados aún no reflejan los esfuerzos del equipo. (coordinación).,2024-03-23,3,negativo
+R10714,D1114,Antofagasta,Particular,Consolidación,"Los recursos son suficientes, pero podrían actualizarse.",2024-12-21,1,neutral
+R10715,D1115,Biobío,Municipal,Consolidación,El seguimiento fue irregular y la comunicación tardía.,2024-04-12,3,negativo
+R10716,D1116,Maule,Particular,Consolidación,"Los estudiantes muestran un gran interés en las actividades propuestas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (motivación).",2024-09-01,2,positivo
+R10717,D1117,Araucanía,Municipal,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (estudiantes).,2024-07-07,2,positivo
+R10718,D1118,Araucanía,Municipal,Piloto,La capacitación inicial fue muy clara y práctica.,2024-10-12,5,positivo
+R10719,D1119,Metropolitana,Rural,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (recursos).",2024-11-03,3,neutral
+R10720,D1120,Ñuble,Rural,Piloto,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar. (coordinación).",2024-04-24,2,positivo
+R10721,D1121,Maule,Subvencionado,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (familias).,2024-04-15,5,positivo
+R10722,D1122,Biobío,Municipal,Escalamiento,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (coordinación).",2024-05-14,2,positivo
+R10723,D1123,Biobío,Particular,Consolidación,Algunos docentes aún se están adaptando a la metodología. Se valora el acompañamiento continuo del equipo técnico. (familias).,2024-12-17,2,neutral
+R10724,D1124,Valparaíso,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada. (tiempo).,2024-06-19,2,neutral
+R10725,D1125,Metropolitana,Municipal,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse.",2024-09-15,5,neutral
+R10726,D1126,Biobío,Particular,Implementación,La capacitación inicial fue muy clara y práctica. (materiales).,2024-09-14,4,positivo
+R10727,D1127,Maule,Subvencionado,Escalamiento,Hubo dificultades técnicas con los recursos digitales. Destaco la buena disposición de los docentes involucrados.,2024-02-29,3,negativo
+R10728,D1128,Coquimbo,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-05-24,3,positivo
+R10729,D1129,Los Lagos,Rural,Implementación,"Los recursos son suficientes, pero podrían actualizarse. (recursos).",2024-10-11,4,neutral
+R10730,D1130,Biobío,Rural,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (docentes).",2024-02-29,4,positivo
+R10731,D1131,Ñuble,Municipal,Implementación,Los resultados de lectura han mejorado notablemente. (aprendizaje).,2024-03-04,3,positivo
+R10732,D1132,Coquimbo,Subvencionado,Piloto,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-26,5,positivo
+R10733,D1133,Los Lagos,Municipal,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico.,2024-12-14,1,positivo
+R10734,D1134,Biobío,Municipal,Piloto,Las familias están más involucradas gracias al programa. (implementación).,2024-08-23,4,positivo
+R10735,D1135,Ñuble,Particular,Implementación,"Los recursos son suficientes, pero podrían actualizarse. (materiales).",2024-04-18,1,neutral
+R10736,D1136,Antofagasta,Rural,Piloto,"Escasez de materiales impresos en algunas escuelas. Además, se observó una mejora en el clima escolar.",2024-07-23,3,negativo
+R10737,D1137,Biobío,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (acompañamiento).,2024-05-25,2,positivo
+R10738,D1138,Coquimbo,Subvencionado,Escalamiento,La capacitación inicial fue muy clara y práctica.,2024-12-06,1,positivo
+R10739,D1139,Ñuble,Particular,Consolidación,Los docentes no recibieron suficiente acompañamiento. Se valora el acompañamiento continuo del equipo técnico.,2024-02-16,4,negativo
+R10740,D1140,Ñuble,Subvencionado,Implementación,Los docentes no recibieron suficiente acompañamiento. Se valora el acompañamiento continuo del equipo técnico. (implementación).,2024-09-10,5,negativo
+R10741,D1141,Coquimbo,Subvencionado,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Se valora el acompañamiento continuo del equipo técnico. (familias).",2024-12-16,3,neutral
+R10742,D1142,Metropolitana,Municipal,Consolidación,Los docentes no recibieron suficiente acompañamiento. (tiempo).,2024-07-30,1,negativo
+R10743,D1143,Valparaíso,Municipal,Piloto,La comunicación con el equipo técnico ha sido adecuada. (docentes).,2024-12-04,4,neutral
+R10744,D1144,Coquimbo,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (coordinación).",2024-12-09,4,positivo
+R10745,D1145,Coquimbo,Municipal,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (tiempo).",2024-09-30,1,neutral
+R10746,D1146,Ñuble,Particular,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico. (seguimiento).,2024-12-19,4,positivo
+R10747,D1147,Araucanía,Municipal,Implementación,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar. (capacitación).",2024-09-03,2,negativo
+R10748,D1148,Antofagasta,Subvencionado,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-06-03,4,neutral
+R10749,D1149,Ñuble,Rural,Consolidación,"La capacitación inicial fue muy clara y práctica. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-01-11,4,positivo
+R10750,D1150,Valparaíso,Rural,Consolidación,Algunos docentes aún se están adaptando a la metodología. Se valora el acompañamiento continuo del equipo técnico. (capacitación).,2024-09-10,5,neutral
+R10751,D1151,Ñuble,Rural,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (seguimiento).",2024-02-01,5,neutral
+R10752,D1152,Ñuble,Municipal,Consolidación,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar. (coordinación).",2024-11-14,3,positivo
+R10753,D1153,Ñuble,Particular,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados.",2024-04-28,5,neutral
+R10754,D1154,Maule,Rural,Escalamiento,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico. (estudiantes).,2024-08-29,2,positivo
+R10755,D1155,Biobío,Subvencionado,Implementación,"Los recursos son suficientes, pero podrían actualizarse. (familias).",2024-03-21,5,neutral
+R10756,D1156,Araucanía,Municipal,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (resultados).",2024-07-02,3,neutral
+R10757,D1157,Los Lagos,Rural,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar.",2024-11-12,2,positivo
+R10758,D1158,Los Lagos,Municipal,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-03-18,5,positivo
+R10759,D1159,Ñuble,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-02-24,5,neutral
+R10760,D1160,Biobío,Municipal,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (evaluación).",2024-07-04,2,neutral
+R10761,D1161,Biobío,Particular,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (evaluación).,2024-03-11,1,neutral
+R10762,D1162,Metropolitana,Subvencionado,Consolidación,Hubo dificultades técnicas con los recursos digitales.,2024-06-23,3,negativo
+R10763,D1163,Biobío,Rural,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Se valora el acompañamiento continuo del equipo técnico. (resultados).",2024-03-11,4,neutral
+R10764,D1164,Antofagasta,Particular,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-08-14,2,neutral
+R10765,D1165,Valparaíso,Particular,Escalamiento,El seguimiento fue irregular y la comunicación tardía.,2024-07-24,2,negativo
+R10766,D1166,Biobío,Municipal,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas.",2024-08-02,4,neutral
+R10767,D1167,Los Lagos,Municipal,Escalamiento,El seguimiento fue irregular y la comunicación tardía. (implementación).,2024-09-27,5,negativo
+R10768,D1168,Antofagasta,Rural,Escalamiento,El seguimiento fue irregular y la comunicación tardía.,2024-11-28,4,negativo
+R10769,D1169,Antofagasta,Particular,Implementación,Escasez de materiales impresos en algunas escuelas. Destaco la buena disposición de los docentes involucrados. (motivación).,2024-02-17,5,negativo
+R10770,D1170,Araucanía,Particular,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (docentes).",2024-09-15,1,neutral
+R10771,D1171,Ñuble,Particular,Piloto,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados. (evaluación).",2024-08-20,3,neutral
+R10772,D1172,Los Lagos,Particular,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (resultados).,2024-12-07,5,negativo
+R10773,D1173,Los Lagos,Rural,Piloto,"La comunicación con el equipo técnico ha sido adecuada. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (acompañamiento).",2024-03-16,4,neutral
+R10774,D1174,Ñuble,Subvencionado,Consolidación,Faltó mayor claridad en los objetivos al inicio de la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-02-09,3,negativo
+R10775,D1175,Coquimbo,Rural,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (seguimiento).",2024-08-13,4,neutral
+R10776,D1176,Ñuble,Rural,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (motivación).",2024-12-26,5,neutral
+R10777,D1177,Biobío,Particular,Piloto,Faltó mayor claridad en los objetivos al inicio de la implementación. (materiales).,2024-11-04,4,negativo
+R10778,D1178,Valparaíso,Particular,Escalamiento,Los resultados de lectura han mejorado notablemente. (motivación).,2024-07-10,3,positivo
+R10779,D1179,Metropolitana,Particular,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. (coordinación).,2024-04-20,2,positivo
+R10780,D1180,Maule,Rural,Escalamiento,Hubo dificultades técnicas con los recursos digitales. Destaco la buena disposición de los docentes involucrados. (materiales).,2024-10-16,4,negativo
+R10781,D1181,Antofagasta,Rural,Consolidación,"Los resultados aún no reflejan los esfuerzos del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-12-07,4,negativo
+R10782,D1182,Los Lagos,Municipal,Consolidación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico. (seguimiento).,2024-05-22,1,positivo
+R10783,D1183,Antofagasta,Municipal,Implementación,El seguimiento fue irregular y la comunicación tardía. Destaco la buena disposición de los docentes involucrados. (evaluación).,2024-11-12,5,negativo
+R10784,D1184,Antofagasta,Municipal,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. (familias).",2024-12-03,5,neutral
+R10785,D1185,Valparaíso,Particular,Consolidación,"Los estudiantes muestran un gran interés en las actividades propuestas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (aprendizaje).",2024-10-28,1,positivo
+R10786,D1186,Maule,Particular,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (implementación).",2024-02-28,1,neutral
+R10787,D1187,Biobío,Particular,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados.",2024-12-13,2,neutral
+R10788,D1188,Los Lagos,Subvencionado,Consolidación,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar. (evaluación).",2024-06-14,3,positivo
+R10789,D1189,Araucanía,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (resultados).,2024-02-28,3,positivo
+R10790,D1190,Maule,Subvencionado,Piloto,La capacitación inicial fue muy clara y práctica. (capacitación).,2024-05-17,5,positivo
+R10791,D1191,Ñuble,Municipal,Implementación,"El seguimiento fue irregular y la comunicación tardía. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (coordinación).",2024-03-13,3,negativo
+R10792,D1192,Antofagasta,Rural,Piloto,Algunos docentes aún se están adaptando a la metodología. (coordinación).,2024-01-01,4,neutral
+R10793,D1193,Coquimbo,Particular,Consolidación,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-06-28,2,negativo
+R10794,D1194,Valparaíso,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-07-21,1,neutral
+R10795,D1195,Araucanía,Particular,Escalamiento,El seguimiento fue irregular y la comunicación tardía. (coordinación).,2024-11-21,3,negativo
+R10796,D1196,Los Lagos,Subvencionado,Consolidación,El seguimiento fue irregular y la comunicación tardía. (implementación).,2024-11-02,3,negativo
+R10797,D1197,Metropolitana,Municipal,Implementación,"El uso de materiales digitales ha sido muy beneficioso. Además, se observó una mejora en el clima escolar.",2024-07-30,5,positivo
+R10798,D1198,Valparaíso,Municipal,Consolidación,El seguimiento fue irregular y la comunicación tardía. (tiempo).,2024-12-10,1,negativo
+R10799,D1199,Valparaíso,Rural,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación. Destaco la buena disposición de los docentes involucrados. (capacitación).,2024-04-08,4,positivo
+R10800,D1200,Los Lagos,Subvencionado,Piloto,El uso de materiales digitales ha sido muy beneficioso. Destaco la buena disposición de los docentes involucrados.,2024-11-10,3,positivo
+R10801,D1001,Metropolitana,Particular,Consolidación,El tiempo destinado no alcanza para completar las actividades. Se valora el acompañamiento continuo del equipo técnico.,2024-12-26,5,negativo
+R10802,D1002,Valparaíso,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo.",2024-03-28,5,positivo
+R10803,D1003,Biobío,Municipal,Implementación,El uso de materiales digitales ha sido muy beneficioso.,2024-02-03,2,positivo
+R10804,D1004,Coquimbo,Subvencionado,Piloto,Las familias están más involucradas gracias al programa.,2024-12-20,5,positivo
+R10805,D1005,Metropolitana,Particular,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (coordinación).,2024-07-27,3,neutral
+R10806,D1006,Araucanía,Municipal,Escalamiento,Las familias están más involucradas gracias al programa. (materiales).,2024-08-03,5,positivo
+R10807,D1007,Araucanía,Rural,Piloto,"El programa funciona bien, aunque hay diferencias entre establecimientos. Destaco la buena disposición de los docentes involucrados. (capacitación).",2024-05-07,2,neutral
+R10808,D1008,Metropolitana,Particular,Escalamiento,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar. (coordinación).",2024-05-06,1,positivo
+R10809,D1009,Antofagasta,Subvencionado,Piloto,"Los recursos son suficientes, pero podrían actualizarse.",2024-11-03,5,neutral
+R10810,D1010,Metropolitana,Municipal,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (tiempo).",2024-06-09,1,neutral
+R10811,D1011,Maule,Municipal,Piloto,Faltó mayor claridad en los objetivos al inicio de la implementación. (estudiantes).,2024-12-12,1,negativo
+R10812,D1012,Araucanía,Municipal,Consolidación,"Los recursos son suficientes, pero podrían actualizarse. (coordinación).",2024-07-15,4,neutral
+R10813,D1013,Ñuble,Particular,Implementación,Los docentes no recibieron suficiente acompañamiento. (capacitación).,2024-02-25,1,negativo
+R10814,D1014,Biobío,Particular,Escalamiento,"El uso de materiales digitales ha sido muy beneficioso. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-08-03,4,positivo
+R10815,D1015,Metropolitana,Subvencionado,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-10-26,4,neutral
+R10816,D1016,Biobío,Rural,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (motivación).,2024-11-04,3,neutral
+R10817,D1017,Biobío,Municipal,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-09-16,5,positivo
+R10818,D1018,Araucanía,Municipal,Escalamiento,"Hubo dificultades técnicas con los recursos digitales. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-04-06,4,negativo
+R10819,D1019,Coquimbo,Rural,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (implementación).",2024-03-24,1,neutral
+R10820,D1020,Araucanía,Subvencionado,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos.",2024-11-15,2,neutral
+R10821,D1021,Maule,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso.,2024-04-04,1,positivo
+R10822,D1022,Araucanía,Particular,Piloto,"Los estudiantes muestran un gran interés en las actividades propuestas. Además, se observó una mejora en el clima escolar. (aprendizaje).",2024-01-16,2,positivo
+R10823,D1023,Los Lagos,Subvencionado,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-04-10,1,positivo
+R10824,D1024,Maule,Municipal,Escalamiento,Los resultados de lectura han mejorado notablemente. (motivación).,2024-04-17,3,positivo
+R10825,D1025,Antofagasta,Rural,Piloto,"Los recursos son suficientes, pero podrían actualizarse.",2024-03-01,2,neutral
+R10826,D1026,Los Lagos,Particular,Consolidación,El tiempo destinado no alcanza para completar las actividades. (seguimiento).,2024-11-21,2,negativo
+R10827,D1027,Biobío,Particular,Implementación,Los resultados aún no reflejan los esfuerzos del equipo. (estudiantes).,2024-01-28,3,negativo
+R10828,D1028,Araucanía,Municipal,Consolidación,Los resultados aún no reflejan los esfuerzos del equipo. (familias).,2024-12-05,5,negativo
+R10829,D1029,Biobío,Particular,Escalamiento,Las familias están más involucradas gracias al programa. Destaco la buena disposición de los docentes involucrados. (aprendizaje).,2024-09-26,4,positivo
+R10830,D1030,Araucanía,Subvencionado,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (materiales).",2024-08-19,2,neutral
+R10831,D1031,Los Lagos,Particular,Piloto,Los resultados de lectura han mejorado notablemente. (recursos).,2024-03-09,1,positivo
+R10832,D1032,Maule,Rural,Consolidación,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar. (implementación).",2024-08-09,4,positivo
+R10833,D1033,Araucanía,Particular,Piloto,La capacitación inicial fue muy clara y práctica. Se valora el acompañamiento continuo del equipo técnico. (aprendizaje).,2024-07-02,1,positivo
+R10834,D1034,Coquimbo,Subvencionado,Piloto,Las familias están más involucradas gracias al programa.,2024-03-01,1,positivo
+R10835,D1035,Coquimbo,Particular,Escalamiento,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-04-07,5,positivo
+R10836,D1036,Coquimbo,Municipal,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo.,2024-05-24,3,negativo
+R10837,D1037,Metropolitana,Rural,Implementación,Hubo dificultades técnicas con los recursos digitales.,2024-07-22,2,negativo
+R10838,D1038,Ñuble,Particular,Piloto,"El uso de materiales digitales ha sido muy beneficioso. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (aprendizaje).",2024-06-09,2,positivo
+R10839,D1039,Los Lagos,Subvencionado,Implementación,La comunicación con el equipo técnico ha sido adecuada. (capacitación).,2024-06-05,1,neutral
+R10840,D1040,Maule,Rural,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (coordinación).,2024-06-15,5,neutral
+R10841,D1041,Maule,Rural,Implementación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (implementación).",2024-07-19,1,positivo
+R10842,D1042,Coquimbo,Municipal,Implementación,Algunos docentes aún se están adaptando a la metodología. (aprendizaje).,2024-02-23,5,neutral
+R10843,D1043,Araucanía,Municipal,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. (recursos).,2024-05-25,2,positivo
+R10844,D1044,Antofagasta,Municipal,Implementación,El uso de materiales digitales ha sido muy beneficioso. (logística).,2024-06-16,4,positivo
+R10845,D1045,Maule,Subvencionado,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. Se valora el acompañamiento continuo del equipo técnico. (tiempo).,2024-04-15,3,positivo
+R10846,D1046,Araucanía,Rural,Escalamiento,La comunicación con el equipo técnico ha sido adecuada. (estudiantes).,2024-04-13,1,neutral
+R10847,D1047,Araucanía,Particular,Consolidación,Hubo dificultades técnicas con los recursos digitales. Se valora el acompañamiento continuo del equipo técnico.,2024-08-23,4,negativo
+R10848,D1048,Maule,Subvencionado,Consolidación,La comunicación con el equipo técnico ha sido adecuada. Se valora el acompañamiento continuo del equipo técnico. (estudiantes).,2024-05-07,2,neutral
+R10849,D1049,Valparaíso,Rural,Piloto,El seguimiento fue irregular y la comunicación tardía. (recursos).,2024-05-02,2,negativo
+R10850,D1050,Valparaíso,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso.,2024-07-29,5,positivo
+R10851,D1051,Maule,Rural,Implementación,"Los resultados de lectura han mejorado notablemente. Además, se observó una mejora en el clima escolar. (implementación).",2024-05-09,2,positivo
+R10852,D1052,Araucanía,Rural,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Se valora el acompañamiento continuo del equipo técnico. (seguimiento).",2024-01-06,3,neutral
+R10853,D1053,Valparaíso,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Se valora el acompañamiento continuo del equipo técnico. (tiempo).",2024-03-12,4,positivo
+R10854,D1054,Biobío,Particular,Piloto,"Los resultados aún no reflejan los esfuerzos del equipo. Además, se observó una mejora en el clima escolar.",2024-09-30,4,negativo
+R10855,D1055,Biobío,Rural,Escalamiento,El uso de materiales digitales ha sido muy beneficioso.,2024-04-01,2,positivo
+R10856,D1056,Antofagasta,Municipal,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (materiales).,2024-12-19,3,neutral
+R10857,D1057,Araucanía,Particular,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Se valora el acompañamiento continuo del equipo técnico.",2024-04-12,1,neutral
+R10858,D1058,Valparaíso,Subvencionado,Piloto,Los estudiantes muestran un gran interés en las actividades propuestas. (acompañamiento).,2024-12-06,2,positivo
+R10859,D1059,Los Lagos,Subvencionado,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (implementación).",2024-10-04,4,neutral
+R10860,D1060,Metropolitana,Rural,Escalamiento,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar. (recursos).",2024-01-07,4,negativo
+R10861,D1061,Los Lagos,Municipal,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-04-21,4,positivo
+R10862,D1062,Antofagasta,Subvencionado,Escalamiento,Las familias están más involucradas gracias al programa.,2024-02-18,5,positivo
+R10863,D1063,Biobío,Particular,Implementación,El uso de materiales digitales ha sido muy beneficioso.,2024-11-21,3,positivo
+R10864,D1064,Maule,Subvencionado,Piloto,El seguimiento fue irregular y la comunicación tardía. (aprendizaje).,2024-04-29,1,negativo
+R10865,D1065,Valparaíso,Municipal,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Se valora el acompañamiento continuo del equipo técnico.",2024-07-10,4,neutral
+R10866,D1066,Los Lagos,Subvencionado,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar. (aprendizaje).",2024-06-11,1,positivo
+R10867,D1067,Araucanía,Particular,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (capacitación).",2024-05-04,2,neutral
+R10868,D1068,Araucanía,Rural,Escalamiento,La comunicación con el equipo técnico ha sido adecuada.,2024-04-03,4,neutral
+R10869,D1069,Metropolitana,Subvencionado,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (acompañamiento).",2024-03-05,1,neutral
+R10870,D1070,Araucanía,Municipal,Consolidación,Las familias están más involucradas gracias al programa.,2024-08-27,3,positivo
+R10871,D1071,Coquimbo,Particular,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-11-21,2,positivo
+R10872,D1072,Los Lagos,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-03-26,4,positivo
+R10873,D1073,Ñuble,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (motivación).",2024-08-06,1,neutral
+R10874,D1074,Coquimbo,Rural,Consolidación,Escasez de materiales impresos en algunas escuelas. (recursos).,2024-06-05,4,negativo
+R10875,D1075,Ñuble,Subvencionado,Implementación,Las familias están más involucradas gracias al programa. (motivación).,2024-04-07,1,positivo
+R10876,D1076,Maule,Rural,Escalamiento,Las familias están más involucradas gracias al programa. (seguimiento).,2024-07-15,4,positivo
+R10877,D1077,Valparaíso,Rural,Implementación,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar.",2024-04-09,4,positivo
+R10878,D1078,Antofagasta,Rural,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo.,2024-12-22,1,negativo
+R10879,D1079,Los Lagos,Municipal,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (materiales).",2024-05-13,5,neutral
+R10880,D1080,Biobío,Municipal,Piloto,"La comunicación con el equipo técnico ha sido adecuada. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-02-17,4,neutral
+R10881,D1081,Maule,Subvencionado,Consolidación,Las familias están más involucradas gracias al programa. (acompañamiento).,2024-05-09,3,positivo
+R10882,D1082,Maule,Municipal,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (estudiantes).",2024-11-21,5,neutral
+R10883,D1083,Maule,Particular,Piloto,Escasez de materiales impresos en algunas escuelas. (acompañamiento).,2024-03-27,4,negativo
+R10884,D1084,Coquimbo,Rural,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (coordinación).,2024-03-31,3,positivo
+R10885,D1085,Ñuble,Subvencionado,Implementación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (evaluación).",2024-04-12,1,positivo
+R10886,D1086,Biobío,Municipal,Escalamiento,Algunos docentes aún se están adaptando a la metodología. Se valora el acompañamiento continuo del equipo técnico. (evaluación).,2024-02-13,4,neutral
+R10887,D1087,Metropolitana,Municipal,Escalamiento,"Los estudiantes muestran un gran interés en las actividades propuestas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (evaluación).",2024-01-04,5,positivo
+R10888,D1088,Ñuble,Rural,Escalamiento,"Faltó mayor claridad en los objetivos al inicio de la implementación. Además, se observó una mejora en el clima escolar. (docentes).",2024-11-05,4,negativo
+R10889,D1089,Araucanía,Particular,Consolidación,El uso de materiales digitales ha sido muy beneficioso.,2024-07-12,5,positivo
+R10890,D1090,Metropolitana,Rural,Consolidación,Los resultados de lectura han mejorado notablemente.,2024-03-12,1,positivo
+R10891,D1091,Antofagasta,Rural,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-01-02,3,neutral
+R10892,D1092,Los Lagos,Rural,Implementación,Los resultados de lectura han mejorado notablemente.,2024-11-06,4,positivo
+R10893,D1093,Valparaíso,Rural,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (familias).",2024-11-06,2,neutral
+R10894,D1094,Antofagasta,Municipal,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-09-11,1,neutral
+R10895,D1095,Ñuble,Subvencionado,Consolidación,El uso de materiales digitales ha sido muy beneficioso.,2024-02-29,4,positivo
+R10896,D1096,Valparaíso,Municipal,Consolidación,"Algunos docentes aún se están adaptando a la metodología. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-01-15,2,neutral
+R10897,D1097,Araucanía,Particular,Consolidación,Escasez de materiales impresos en algunas escuelas.,2024-12-09,1,negativo
+R10898,D1098,Araucanía,Municipal,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (implementación).",2024-07-12,4,neutral
+R10899,D1099,Araucanía,Particular,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (resultados).",2024-05-28,1,neutral
+R10900,D1100,Valparaíso,Particular,Implementación,Los resultados de lectura han mejorado notablemente.,2024-06-09,4,positivo
+R10901,D1101,Maule,Particular,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-12-13,2,neutral
+R10902,D1102,Antofagasta,Rural,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (capacitación).",2024-03-15,3,neutral
+R10903,D1103,Biobío,Municipal,Escalamiento,Hubo dificultades técnicas con los recursos digitales. (estudiantes).,2024-06-07,5,negativo
+R10904,D1104,Araucanía,Rural,Escalamiento,Faltó mayor claridad en los objetivos al inicio de la implementación. Se valora el acompañamiento continuo del equipo técnico.,2024-12-26,4,negativo
+R10905,D1105,Araucanía,Municipal,Implementación,"El trabajo colaborativo entre docentes ha fortalecido la implementación. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-06,4,positivo
+R10906,D1106,Metropolitana,Rural,Escalamiento,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-08-04,4,positivo
+R10907,D1107,Coquimbo,Subvencionado,Consolidación,"Los resultados aún no reflejan los esfuerzos del equipo. Además, se observó una mejora en el clima escolar. (estudiantes).",2024-02-19,2,negativo
+R10908,D1108,Coquimbo,Rural,Implementación,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-10-22,2,positivo
+R10909,D1109,Metropolitana,Particular,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (acompañamiento).",2024-12-13,2,neutral
+R10910,D1110,Valparaíso,Particular,Consolidación,La capacitación inicial fue muy clara y práctica. (materiales).,2024-04-01,1,positivo
+R10911,D1111,Maule,Subvencionado,Piloto,Las familias están más involucradas gracias al programa. (motivación).,2024-03-01,2,positivo
+R10912,D1112,Maule,Municipal,Consolidación,Los resultados de lectura han mejorado notablemente.,2024-11-28,4,positivo
+R10913,D1113,Valparaíso,Municipal,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (evaluación).,2024-11-24,5,positivo
+R10914,D1114,Valparaíso,Subvencionado,Consolidación,Las familias están más involucradas gracias al programa. (docentes).,2024-09-04,4,positivo
+R10915,D1115,Antofagasta,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar.",2024-12-24,1,positivo
+R10916,D1116,Ñuble,Municipal,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación.,2024-04-16,1,positivo
+R10917,D1117,Los Lagos,Municipal,Piloto,Las familias están más involucradas gracias al programa. (aprendizaje).,2024-03-06,5,positivo
+R10918,D1118,Metropolitana,Municipal,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-09-16,3,positivo
+R10919,D1119,Antofagasta,Particular,Consolidación,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar. (materiales).",2024-03-12,5,positivo
+R10920,D1120,Los Lagos,Subvencionado,Piloto,"Los recursos son suficientes, pero podrían actualizarse.",2024-12-05,1,neutral
+R10921,D1121,Antofagasta,Subvencionado,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-05-22,2,positivo
+R10922,D1122,Maule,Rural,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados. (recursos).",2024-05-10,4,neutral
+R10923,D1123,Araucanía,Particular,Implementación,El tiempo destinado no alcanza para completar las actividades. (docentes).,2024-08-02,2,negativo
+R10924,D1124,Valparaíso,Particular,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación. (resultados).,2024-09-29,1,positivo
+R10925,D1125,Coquimbo,Subvencionado,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Además, se observó una mejora en el clima escolar. (implementación).",2024-05-20,1,neutral
+R10926,D1126,Valparaíso,Subvencionado,Escalamiento,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Además, se observó una mejora en el clima escolar.",2024-10-28,4,positivo
+R10927,D1127,Antofagasta,Particular,Piloto,Los resultados de lectura han mejorado notablemente.,2024-01-25,2,positivo
+R10928,D1128,Antofagasta,Rural,Consolidación,El trabajo colaborativo entre docentes ha fortalecido la implementación. Destaco la buena disposición de los docentes involucrados.,2024-10-30,2,positivo
+R10929,D1129,Biobío,Rural,Escalamiento,El uso de materiales digitales ha sido muy beneficioso. (motivación).,2024-01-28,3,positivo
+R10930,D1130,Biobío,Rural,Escalamiento,Algunos docentes aún se están adaptando a la metodología. (aprendizaje).,2024-08-27,5,neutral
+R10931,D1131,Araucanía,Particular,Piloto,La capacitación inicial fue muy clara y práctica.,2024-06-05,4,positivo
+R10932,D1132,Valparaíso,Subvencionado,Piloto,"Los resultados aún no reflejan los esfuerzos del equipo. Además, se observó una mejora en el clima escolar. (resultados).",2024-02-13,3,negativo
+R10933,D1133,Antofagasta,Subvencionado,Consolidación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (coordinación).",2024-09-11,5,neutral
+R10934,D1134,Maule,Municipal,Implementación,La comunicación con el equipo técnico ha sido adecuada.,2024-01-04,4,neutral
+R10935,D1135,Biobío,Subvencionado,Implementación,"La comunicación con el equipo técnico ha sido adecuada. Además, se observó una mejora en el clima escolar.",2024-02-08,3,neutral
+R10936,D1136,Biobío,Particular,Piloto,"Los docentes no recibieron suficiente acompañamiento. Además, se observó una mejora en el clima escolar. (seguimiento).",2024-06-22,2,negativo
+R10937,D1137,Ñuble,Particular,Escalamiento,Los resultados aún no reflejan los esfuerzos del equipo. (estudiantes).,2024-04-19,1,negativo
+R10938,D1138,Antofagasta,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Destaco la buena disposición de los docentes involucrados.",2024-11-12,4,neutral
+R10939,D1139,Valparaíso,Municipal,Escalamiento,Los estudiantes muestran un gran interés en las actividades propuestas. (logística).,2024-04-05,4,positivo
+R10940,D1140,Maule,Municipal,Consolidación,Los estudiantes muestran un gran interés en las actividades propuestas. (motivación).,2024-01-04,2,positivo
+R10941,D1141,Maule,Subvencionado,Escalamiento,Escasez de materiales impresos en algunas escuelas. Se valora el acompañamiento continuo del equipo técnico. (logística).,2024-02-25,4,negativo
+R10942,D1142,Metropolitana,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Destaco la buena disposición de los docentes involucrados.",2024-02-26,2,neutral
+R10943,D1143,Biobío,Subvencionado,Consolidación,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. Destaco la buena disposición de los docentes involucrados.",2024-12-06,3,positivo
+R10944,D1144,Biobío,Particular,Consolidación,La capacitación inicial fue muy clara y práctica.,2024-09-13,4,positivo
+R10945,D1145,Antofagasta,Municipal,Implementación,Los estudiantes muestran un gran interés en las actividades propuestas. (logística).,2024-01-27,3,positivo
+R10946,D1146,Coquimbo,Rural,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (estudiantes).",2024-08-07,2,neutral
+R10947,D1147,Coquimbo,Subvencionado,Consolidación,La comunicación con el equipo técnico ha sido adecuada. (evaluación).,2024-04-11,4,neutral
+R10948,D1148,Araucanía,Subvencionado,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (recursos).",2024-03-02,2,neutral
+R10949,D1149,Maule,Municipal,Implementación,"Los recursos son suficientes, pero podrían actualizarse.",2024-02-16,1,neutral
+R10950,D1150,Ñuble,Municipal,Consolidación,"Las familias están más involucradas gracias al programa. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (coordinación).",2024-11-25,1,positivo
+R10951,D1151,Araucanía,Particular,Piloto,Los resultados de lectura han mejorado notablemente. Destaco la buena disposición de los docentes involucrados.,2024-04-03,1,positivo
+R10952,D1152,Coquimbo,Municipal,Consolidación,El uso de materiales digitales ha sido muy beneficioso. (familias).,2024-04-04,3,positivo
+R10953,D1153,Antofagasta,Subvencionado,Escalamiento,"Escasez de materiales impresos en algunas escuelas. Además, se observó una mejora en el clima escolar. (capacitación).",2024-07-03,3,negativo
+R10954,D1154,Araucanía,Rural,Piloto,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (docentes).",2024-02-24,2,neutral
+R10955,D1155,Valparaíso,Municipal,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (aprendizaje).",2024-06-03,4,neutral
+R10956,D1156,Araucanía,Rural,Escalamiento,El tiempo destinado no alcanza para completar las actividades. (motivación).,2024-10-13,3,negativo
+R10957,D1157,Valparaíso,Rural,Consolidación,Hubo dificultades técnicas con los recursos digitales. (coordinación).,2024-09-25,5,negativo
+R10958,D1158,Biobío,Particular,Piloto,El tiempo destinado no alcanza para completar las actividades.,2024-10-16,1,negativo
+R10959,D1159,Biobío,Rural,Consolidación,El seguimiento fue irregular y la comunicación tardía. Se valora el acompañamiento continuo del equipo técnico. (tiempo).,2024-10-14,4,negativo
+R10960,D1160,Metropolitana,Rural,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Además, se observó una mejora en el clima escolar. (acompañamiento).",2024-06-04,2,neutral
+R10961,D1161,Antofagasta,Subvencionado,Escalamiento,Los resultados de lectura han mejorado notablemente. (materiales).,2024-01-21,2,positivo
+R10962,D1162,Araucanía,Subvencionado,Piloto,Escasez de materiales impresos en algunas escuelas. (materiales).,2024-01-01,3,negativo
+R10963,D1163,Maule,Particular,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Destaco la buena disposición de los docentes involucrados.",2024-01-30,1,neutral
+R10964,D1164,Metropolitana,Municipal,Consolidación,El tiempo destinado no alcanza para completar las actividades. (docentes).,2024-11-30,3,negativo
+R10965,D1165,Araucanía,Particular,Escalamiento,El seguimiento fue irregular y la comunicación tardía. (aprendizaje).,2024-04-14,5,negativo
+R10966,D1166,Maule,Particular,Implementación,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-02,1,neutral
+R10967,D1167,Biobío,Particular,Piloto,"Hay avances en comprensión, pero faltan evidencias cuantitativas. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (familias).",2024-06-07,2,neutral
+R10968,D1168,Maule,Subvencionado,Consolidación,"Los resultados aún no reflejan los esfuerzos del equipo. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (tiempo).",2024-11-26,4,negativo
+R10969,D1169,Maule,Rural,Piloto,"Las familias están más involucradas gracias al programa. Además, se observó una mejora en el clima escolar.",2024-02-26,1,positivo
+R10970,D1170,Coquimbo,Subvencionado,Piloto,El seguimiento fue irregular y la comunicación tardía. (tiempo).,2024-01-05,1,negativo
+R10971,D1171,Ñuble,Rural,Implementación,"Los recursos son suficientes, pero podrían actualizarse. (motivación).",2024-06-06,3,neutral
+R10972,D1172,Valparaíso,Municipal,Piloto,Algunos docentes aún se están adaptando a la metodología. Destaco la buena disposición de los docentes involucrados.,2024-02-22,5,neutral
+R10973,D1173,Araucanía,Municipal,Implementación,Las familias están más involucradas gracias al programa. (capacitación).,2024-08-06,4,positivo
+R10974,D1174,Valparaíso,Rural,Implementación,El uso de materiales digitales ha sido muy beneficioso. Se valora el acompañamiento continuo del equipo técnico.,2024-02-26,2,positivo
+R10975,D1175,Metropolitana,Subvencionado,Implementación,Los resultados de lectura han mejorado notablemente. Destaco la buena disposición de los docentes involucrados. (tiempo).,2024-08-07,5,positivo
+R10976,D1176,Coquimbo,Particular,Piloto,"Excelente acompañamiento pedagógico, se nota el compromiso del equipo. (estudiantes).",2024-05-18,4,positivo
+R10977,D1177,Valparaíso,Municipal,Implementación,"Los recursos son suficientes, pero podrían actualizarse.",2024-12-01,2,neutral
+R10978,D1178,Ñuble,Municipal,Piloto,La capacitación inicial fue muy clara y práctica.,2024-10-22,4,positivo
+R10979,D1179,Biobío,Rural,Escalamiento,Escasez de materiales impresos en algunas escuelas. Destaco la buena disposición de los docentes involucrados.,2024-06-12,4,negativo
+R10980,D1180,Los Lagos,Subvencionado,Implementación,La comunicación con el equipo técnico ha sido adecuada.,2024-07-15,4,neutral
+R10981,D1181,Maule,Municipal,Consolidación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (resultados).",2024-09-26,5,neutral
+R10982,D1182,Araucanía,Particular,Piloto,Los resultados aún no reflejan los esfuerzos del equipo.,2024-04-14,1,negativo
+R10983,D1183,Metropolitana,Particular,Escalamiento,La capacitación inicial fue muy clara y práctica.,2024-03-12,3,positivo
+R10984,D1184,Araucanía,Subvencionado,Implementación,"El seguimiento ha sido regular, aunque se requiere más retroalimentación.",2024-01-29,2,neutral
+R10985,D1185,Maule,Particular,Piloto,El uso de materiales digitales ha sido muy beneficioso. (capacitación).,2024-12-25,1,positivo
+R10986,D1186,Metropolitana,Subvencionado,Escalamiento,"El programa funciona bien, aunque hay diferencias entre establecimientos. (recursos).",2024-03-13,1,neutral
+R10987,D1187,Biobío,Subvencionado,Consolidación,Los estudiantes muestran un gran interés en las actividades propuestas.,2024-03-12,5,positivo
+R10988,D1188,Ñuble,Municipal,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse.",2024-02-26,2,neutral
+R10989,D1189,Maule,Rural,Consolidación,"El uso de materiales digitales ha sido muy beneficioso. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (capacitación).",2024-10-10,3,positivo
+R10990,D1190,Coquimbo,Municipal,Consolidación,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (recursos).",2024-03-05,2,negativo
+R10991,D1191,Antofagasta,Municipal,Consolidación,"El programa funciona bien, aunque hay diferencias entre establecimientos. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-09-01,3,neutral
+R10992,D1192,Maule,Subvencionado,Escalamiento,"Hay avances en comprensión, pero faltan evidencias cuantitativas. (logística).",2024-02-25,1,neutral
+R10993,D1193,Coquimbo,Subvencionado,Piloto,Las familias están más involucradas gracias al programa. (resultados).,2024-02-03,2,positivo
+R10994,D1194,Metropolitana,Subvencionado,Escalamiento,"Los recursos son suficientes, pero podrían actualizarse. Sin embargo, aún se requiere mayor coordinación con los equipos locales.",2024-02-13,5,neutral
+R10995,D1195,Los Lagos,Municipal,Escalamiento,"El seguimiento ha sido regular, aunque se requiere más retroalimentación. (materiales).",2024-01-05,3,neutral
+R10996,D1196,Los Lagos,Subvencionado,Piloto,Hubo dificultades técnicas con los recursos digitales. (seguimiento).,2024-06-18,4,negativo
+R10997,D1197,Ñuble,Municipal,Escalamiento,"Los docentes no recibieron suficiente acompañamiento. Sin embargo, aún se requiere mayor coordinación con los equipos locales. (seguimiento).",2024-03-23,2,negativo
+R10998,D1198,Araucanía,Subvencionado,Implementación,"El programa funciona bien, aunque hay diferencias entre establecimientos. (resultados).",2024-09-13,5,neutral
+R10999,D1199,Los Lagos,Rural,Implementación,Los docentes no recibieron suficiente acompañamiento.,2024-06-22,3,negativo
+R11000,D1200,Araucanía,Subvencionado,Piloto,El trabajo colaborativo entre docentes ha fortalecido la implementación. (seguimiento).,2024-03-19,5,positivo
